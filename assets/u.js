@@ -32,7 +32,8 @@
 
     var RE_JETON = /^[a-z0-9]{4,12}$/;
     var RE_ASIN = /^[A-Z0-9]{10}$/;
-    var RE_CHEMIN = /^(livres|livre|ressources)\/[A-Za-z0-9._-]+\.(pdf|html)$/;
+    /* 01/12/2026 : les pages à la racine (cadeaux-noel-livres-enfants.html, bon-cadeau-livre.html...) sont acceptées */
+    var RE_CHEMIN = /^((livres|livre|ressources)\/)?[A-Za-z0-9_-][A-Za-z0-9._-]*\.(pdf|html)$/;
 
     function lire(cle) { try { return window.sessionStorage.getItem(cle); } catch (e) { return null; } }
     function ecrire(cle, v) { try { window.sessionStorage.setItem(cle, v); } catch (e) {} }
