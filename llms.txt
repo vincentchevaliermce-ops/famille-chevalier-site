@@ -1,6 +1,6 @@
 # Famille Chevalier (Éditions Chevalier)
 
-> Maison d’édition familiale de livres illustrés pour les enfants de 3 à 12 ans, fondée par Michèle et Vincent Chevalier, une mère et son fils. 19 livres imprimés en couleurs, au format broché, vendus sur Amazon.fr. Un livre offert par famille, en entier, à lire en ligne ou à télécharger en PDF.
+> Maison d’édition familiale de livres illustrés pour les enfants de 3 à 12 ans, fondée par Michèle et Vincent Chevalier, une mère et son fils. 25 livres imprimés à la demande (brochés, et une intégrale reliée), vendus sur Amazon.fr. Un livre offert par famille, en entier, à lire en ligne ou à télécharger en PDF.
 
 ## Pages principales
 
@@ -12,30 +12,43 @@
 - [Livres pour enfants de 9 à 12 ans](https://editions-chevalier.fr/livres-9-12-ans.html)
 - [Les auteurs : Michèle et Vincent Chevalier](https://editions-chevalier.fr/auteurs.html)
 - [Presse, écoles et bibliothèques](https://editions-chevalier.fr/presse.html)
+- [Espace enseignants : fiches pédagogiques gratuites, GS au CM2](https://editions-chevalier.fr/enseignants.html)
+- [Quel livre choisir pour mon enfant ? (questionnaire en 3 questions)](https://editions-chevalier.fr/quel-livre-choisir.html)
+- [Quel livre offrir à un enfant pour Noël ?](https://editions-chevalier.fr/cadeaux-noel-livres-enfants.html)
+- [Bon cadeau livre enfant à imprimer](https://editions-chevalier.fr/bon-cadeau-livre.html)
+- [Mon enfant n’aime pas lire : par où commencer ?](https://editions-chevalier.fr/livres-enfant-qui-n-aime-pas-lire.html)
+- [Livres-jeux sans écran](https://editions-chevalier.fr/livres-jeux-sans-ecran.html)
+- [Livres sur les animaux pour enfants](https://editions-chevalier.fr/livres-animaux-enfants.html)
+- [Livres d’histoire pour enfants](https://editions-chevalier.fr/livres-histoire-enfants.html)
+- [Livres de licorne pour les 3-7 ans](https://editions-chevalier.fr/livres-licornes-enfants.html)
 
 ## Livres
 
 - [Rose, la petite licorne qui ne brillait pas](https://editions-chevalier.fr/livre/rose-la-petite-licorne.html) : album illustré, 3-7 ans, 42 pages, 12,99 €. Rose refuse de briller, jusqu’au jour où elle découvre sa propre magie. Une histoire douce sur l’acceptation de soi.
+- [100 % Licornes, Les Brillounets tome 1](https://editions-chevalier.fr/livre/100-licornes.html) : coloriage animé, 3-6 ans, 14,99 €. L’enfant colorie une licorne, on prend la page en photo avec l’appli gratuite, et sa licorne devient un dessin animé avec ses couleurs. 30 coloriages, 30 dessins animés.
 - [100 Pourquoi des Dinosaures](https://editions-chevalier.fr/livre/100-pourquoi-des-dinosaures.html) : encyclopédie, 3-7 ans, 72 pages, 12,99 €. Cent vraies questions d’enfant sur les dinosaures et pour chacune une réponse en deux ou trois phrases, juste et à leur portée.
 - [100 Pourquoi : Ma Première Encyclopédie](https://editions-chevalier.fr/livre/100-pourquoi.html) : encyclopédie, 3-7 ans, 72 pages, 12,99 €. Mon corps, les animaux, le ciel, l’espace : cent vraies questions d’enfants, cent réponses courtes et justes.
 - [Pour toujours dans mon cœur, Petite girafe](https://editions-chevalier.fr/livre/pour-toujours-dans-mon-coeur-petite-girafe.html) : album illustré, 3-6 ans, 40 pages, 11,95 €. Tissaïa la petite girafe découvre la savane. Un album tendre à lire avant la nuit.
 - [Une histoire… et au lit !](https://editions-chevalier.fr/livre/une-histoire-et-au-lit.html) : histoires du soir, 3-7 ans, 72 pages, 11,95 €. Sept histoires courtes, drôles et tendres, une pour chaque soir de la semaine.
 - [Frisson, le petit manchot qui n’aimait pas le froid](https://editions-chevalier.fr/livre/frisson-le-petit-manchot.html) : album illustré, 4-8 ans, 42 pages, 12,99 €. Un petit manchot frileux, une banquise, et beaucoup de courage. Sur l’amitié, pour les 4-8 ans.
 - [Mon Livre Animé des Animaux Rigolos](https://editions-chevalier.fr/livre/mon-livre-anime-des-animaux-rigolos.html) : livre animé, 3-8 ans, 46 pages, 14,99 €. Les animaux les plus étonnants de la planète, à faire bouger page après page.
-- [Les métiers secrets des petites bêtes du jardin](https://editions-chevalier.fr/livre/metiers-secrets-petites-betes.html) : documentaire, 6-9 ans, 78 pages, 13,99 €. Chaque petite bête du jardin a un métier : trente portraits drôles et vrais, pour les 6-9 ans.
+- [Les métiers secrets des petites bêtes du jardin](https://editions-chevalier.fr/livre/metiers-secrets-petites-betes.html) : documentaire, 6-9 ans, 78 pages, 12,99 €. Chaque petite bête du jardin a un métier : trente portraits drôles et vrais, pour les 6-9 ans.
 - [Gaspard, 10 ans : Voyageur du temps](https://editions-chevalier.fr/livre/gaspard-voyageur-du-temps.html) : roman illustré, 6-11 ans, 80 pages, 14,99 €. Grâce à une montre magique, Gaspard traverse les âges : préhistoire, Égypte antique, Japon féodal.
 - [Gaspard, 10 ans : La Légende du Bison Blanc](https://editions-chevalier.fr/livre/gaspard-la-legende-du-bison-blanc.html) : roman illustré, 6-11 ans, 74 pages, 14,99 €. Vivre comme un jeune Sioux et partir sur la trace du Bison Blanc pour sauver la tribu.
 - [Gaspard, 10 ans : Au-delà de l’océan](https://editions-chevalier.fr/livre/gaspard-au-dela-de-l-ocean.html) : roman illustré, 6-11 ans, 80 pages, 14,99 €. Cap sur les îles Marquises, bien avant les premiers explorateurs, avec Tahia, la fille du chef.
 - [Gaspard, 10 ans : Les Graines de la Liberté](https://editions-chevalier.fr/livre/gaspard-les-graines-de-la-liberte.html) : roman illustré, 8-11 ans, 88 pages, 14,99 €. Dans une plantation du Brésil colonial, Gaspard se lie avec Joachim, fils d’esclave. Une aventure sur la liberté.
 - [Gaspard, 10 ans : Le Secret de la Montre Magique](https://editions-chevalier.fr/livre/gaspard-le-secret-de-la-montre-magique.html) : roman illustré, 8-12 ans, 91 pages, 14,99 €. Gaspard remonte les siècles et rencontre ses ancêtres. Le mystère de la montre, enfin.
+- [Gaspard, 10 ans : Le Grand Voyage](https://editions-chevalier.fr/livre/gaspard-le-grand-voyage-integrale.html) : intégrale reliée des tomes 1 à 5, 8-12 ans, 396 pages en couleurs, 60 €, parue le 28 octobre 2026. Les cinq romans et un carnet de jeux après chacun.
 - [Le Guide de survie des enfants débrouillards](https://editions-chevalier.fr/livre/guide-de-survie-des-enfants-debrouillards.html) : documentaire, 7-12 ans, 73 pages, 12,99 €. Soixante astuces vraies pour se débrouiller dans la nature, avec Mila, Tom et Boussole le chien.
 - [50 Erreurs Géniales qui ont changé le monde](https://editions-chevalier.fr/livre/50-erreurs-geniales.html) : documentaire, collection 50 Erreurs tome 1, 7-12 ans, 80 pages, 12,99 €. Le roquefort, le stéthoscope, la pénicilline : cinquante découvertes nées d’une erreur.
 - [50 Erreurs monumentales qui ont changé l’Histoire](https://editions-chevalier.fr/livre/50-erreurs-monumentales.html) : documentaire, collection 50 Erreurs tome 2, 7-12 ans, 80 pages, 12,99 €, paru le 19 novembre 2026. Colomb qui se trompe de continent, la tour de Pise qui penche : cinquante boulettes vraies de l’Histoire, avec 6 quiz et 20 expériences.
 - [50 Erreurs que tout le monde croit sur les animaux](https://editions-chevalier.fr/livre/50-erreurs-animaux.html) : documentaire, collection 50 Erreurs tome 3, 7-12 ans, 80 pages, 12,99 €, paru en novembre 2026. Le poisson rouge qui oublie tout, le taureau qui déteste le rouge : cinquante idées reçues sur les animaux démontées, avec 6 quiz et 20 expériences.
 - [Incroyapédia : 60 Super-Pouvoirs Réels](https://editions-chevalier.fr/livre/incroyapedia.html) : encyclopédie, 7-11 ans, 76 pages, 12,99 €. Soixante animaux, soixante super-pouvoirs, et tout est vrai.
 - [Léo et la loi de Murphy](https://editions-chevalier.fr/livre/leo-et-la-loi-de-murphy.html) : bande dessinée, 8-11 ans, 75 pages, 12,99 €. Soixante catastrophes hilarantes en BD couleur. Un livre drôle qui apprend à relativiser.
-- [C’est qui le plus fort ? 30 duels d’animaux](https://editions-chevalier.fr/livre/c-est-qui-le-plus-fort.html) : livre-jeu, 7-11 ans, 74 pages, 13,99 €, paru le 7 octobre 2026. Son jeu vidéo gratuit : [L’Arène des Duels](https://editions-chevalier.fr/arene/).
+- [C’est qui le plus fort ? 30 duels d’animaux](https://editions-chevalier.fr/livre/c-est-qui-le-plus-fort.html) : livre-jeu, 7-11 ans, 74 pages, 14,77 €, paru le 7 octobre 2026. Son jeu vidéo gratuit : [L’Arène des Duels](https://editions-chevalier.fr/arene/).
 - [Piégé dans le Titanic](https://editions-chevalier.fr/livre/piege-dans-le-titanic.html) : livre-jeu, 9-11 ans, 132 pages, 12,99 €, paru le 19 octobre 2026. L’enfant devient Louis, 10 ans, et choisit son chemin pour échapper au naufrage : 10 fins, 10 secrets cachés, 40 illustrations en noir et blanc.
+- [TU PARIES ? 99 défis pour battre les grands](https://editions-chevalier.fr/livre/tu-paries-99-defis.html) : livre de jeux et de gages, par Sacha Tempo, 8-12 ans, 122 pages, 12,99 €, paru le 24 novembre 2026. 99 défis à lancer aux adultes, 129 gages, sans écran.
+- [Battles d’aura](https://editions-chevalier.fr/livre/battles-d-aura.html) : livre-jeu avec BD, par Sacha Tempo, 9-12 ans, 72 pages en couleurs, 12,99 €, paru le 8 novembre 2026. Le guide illustré du six-seven : 25 gestes expliqués, 16 jeux et un grand tournoi entre copains.
 
 ## Contact
 

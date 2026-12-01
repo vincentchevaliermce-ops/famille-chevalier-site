@@ -405,3 +405,46 @@ footer h2.foot-h{font-family:var(--sans);font-size:.75rem;line-height:1.6;letter
 .tag b.best{color:var(--accent);font-weight:600}
 .hero-proof{gap:28px}
 @media(min-width:981px){.hero-proof{flex-wrap:nowrap}}
+/* Livre offert : choix par couverture */
+.cover-pick{margin-top:26px}
+.cp-label{font-size:.88rem;font-weight:600;color:var(--ink)!important;margin-bottom:10px}
+.cp-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.pick{border:2px solid transparent;border-radius:5px;padding:0;background:none;cursor:pointer;line-height:0;transition:transform .15s,border-color .15s;box-shadow:0 4px 10px rgba(28,31,42,.12)}
+.pick img{border-radius:3px;aspect-ratio:2/3;object-fit:cover;width:100%}
+.pick:hover{transform:translateY(-2px)}
+.pick.is-on{border-color:var(--accent);box-shadow:0 0 0 3px rgba(184,69,46,.25)}
+.cp-chosen{font-size:.9rem;font-weight:600;color:var(--accent-ink)!important;margin-top:12px;min-height:1.4em}
+.gift-proof{display:inline-block;margin-top:6px;color:#9A7A1F}
+@media(max-width:700px){.cp-grid{grid-template-columns:repeat(5,1fr);gap:8px}}
+/* Quiz « Quel livre pour mon enfant ? » */
+.quiz{padding-top:56px}
+.qz{max-width:760px}
+.qz-step{border:0;padding:0;margin:0}
+.qz-step legend{font-family:var(--serif);font-size:clamp(1.5rem,2.6vw,2rem);font-weight:500;margin-bottom:22px;line-height:1.25}
+.qz-n{display:block;font-family:var(--sans);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:8px}
+.qz-opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.qz-opt{font:inherit;font-size:1rem;font-weight:500;text-align:left;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px;cursor:pointer;transition:border-color .15s,transform .15s,box-shadow .15s}
+.qz-opt:hover,.qz-opt:focus-visible{border-color:var(--ink);transform:translateY(-2px);box-shadow:0 8px 20px rgba(28,31,42,.08)}
+.qz-result h2{margin:10px 0 26px}
+.qz-books{display:grid;gap:22px}
+.qz-book{display:grid;grid-template-columns:120px 1fr;gap:26px;align-items:start;border:1px solid var(--line);border-radius:10px;padding:22px}
+.qz-book img{border-radius:3px;box-shadow:0 8px 20px rgba(28,31,42,.16)}
+.qz-book h3{font-size:1.3rem;margin-bottom:6px}
+.qz-book h3 a{text-decoration:none;color:inherit}
+.qz-book p{color:var(--ink-2);font-size:.95rem;max-width:62ch}
+.qz-cta{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:16px}
+.qz-again{margin-top:26px;display:flex;gap:24px;flex-wrap:wrap}
+@media(max-width:700px){.qz-book{grid-template-columns:84px 1fr;gap:16px;padding:16px}.qz-cta .btn{width:100%;justify-content:center}}
+/* Espace enseignants : ressources */
+.res-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.res{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:10px;padding:24px;transition:border-color .2s,transform .2s}
+.res:hover{border-color:var(--ink);transform:translateY(-2px)}
+.res b{font-family:var(--serif);font-size:1.25rem;font-weight:500;line-height:1.25}
+.res-lvl{font-size:.85rem;color:var(--ink-3);font-weight:500}
+.res p{color:var(--ink-2);font-size:.93rem;flex:1;margin:6px 0 10px}
+.res .link{align-self:flex-start}
+@media(max-width:980px){.res-grid{grid-template-columns:1fr}}
+/* Pied de page à cinq colonnes (Idées de lecture) */
+footer .cols{grid-template-columns:1.3fr 1fr 1fr .8fr 1.2fr;gap:32px}
+@media(max-width:980px){footer .cols{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){footer .cols{grid-template-columns:1fr}}
