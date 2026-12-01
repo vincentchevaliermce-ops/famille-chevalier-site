@@ -308,3 +308,65 @@ footer h2.foot-h{font-family:var(--sans);font-size:.75rem;line-height:1.6;letter
 .gift-page h1{font-size:clamp(2rem,3.6vw,2.8rem);margin:14px 0 18px}
 .age-picks .pourqui li{margin-bottom:6px;font-size:.95rem}
 .age-picks .pourqui a{text-decoration:none;border-bottom:1px solid var(--line)}
+
+
+/* ---------- Montée en gamme du 01/12/2026 ---------- */
+/* Bandeau saisonnier (Noël), retiré automatiquement après le 25/12 */
+.noel-band{background:var(--ink);color:#fff;font-size:.9rem}
+.noel-band .wrap{display:flex;gap:10px 18px;align-items:center;justify-content:center;flex-wrap:wrap;padding-top:10px;padding-bottom:10px;text-align:center}
+.noel-band a{color:#fff;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.5)}
+.noel-band a:hover{border-bottom-color:#fff}
+.callout{margin-top:30px;max-width:64ch;background:var(--cream);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:6px;padding:16px 20px}
+.callout b{font-weight:600}
+.callout p{color:var(--ink-2);font-size:.95rem;margin-top:4px}
+.callout a{color:var(--accent-ink)}
+.cat-grid.cat-3{grid-template-columns:repeat(3,1fr);gap:32px 32px}
+/* Profils « un livre qui lui ressemble » */
+.profiles{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.profile{background:#fff;border:1px solid var(--line);border-radius:8px;padding:24px}
+.profile h3{font-size:1.25rem;margin-bottom:6px}
+.profile p{color:var(--ink-2);font-size:.93rem;margin-bottom:16px}
+.minis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.mini{text-decoration:none;display:block}
+.mini img{border-radius:3px;box-shadow:0 6px 16px rgba(28,31,42,.14);aspect-ratio:2/3;object-fit:cover;width:100%;transition:transform .2s}
+.mini:hover img{transform:translateY(-3px)}
+.mini span{display:block;font-size:.76rem;line-height:1.3;color:var(--ink-2);margin-top:7px}
+/* Séries à offrir */
+.coffrets{display:grid;gap:22px}
+.coffret{display:grid;grid-template-columns:auto 1fr;gap:30px;align-items:center;border:1px solid var(--line);border-radius:8px;padding:24px 28px}
+.coffret-covers{display:flex}
+.coffret-covers img{width:72px;border-radius:3px;box-shadow:0 6px 16px rgba(28,31,42,.18);margin-left:-26px;border:2px solid #fff}
+.coffret-covers img:first-child{margin-left:0}
+.coffret h3{font-size:1.35rem;margin-bottom:4px}
+.coffret p{color:var(--ink-2);font-size:.95rem;margin-bottom:8px}
+.coffret-price b{color:var(--ink)}
+.coffret-price .muted{font-size:.85rem}
+/* Bon cadeau */
+.bon{padding-top:56px}
+.bon-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+.bon-form textarea{width:100%;font:inherit;font-size:1rem;padding:13px 14px;border:1px solid var(--line);border-radius:6px;resize:vertical}
+.bon-form textarea:focus{outline:2px solid var(--accent-ink);outline-offset:2px}
+.bon-form .btn{width:100%;justify-content:center}
+.bon-preview{position:sticky;top:96px}
+.bon-card{display:grid;grid-template-columns:38% 1fr;gap:6%;align-items:center;aspect-ratio:297/210;background:#FFFDF8;border:1px solid var(--line);border-radius:10px;padding:5%;box-shadow:0 18px 44px rgba(28,31,42,.14);position:relative;overflow:hidden;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.bon-card::before{content:"";position:absolute;inset:3%;border:1.5px dashed rgba(184,69,46,.45);border-radius:8px;pointer-events:none}
+.bon-cover img{border-radius:3px;box-shadow:0 12px 28px rgba(28,31,42,.25);transform:rotate(-3deg)}
+.bon-text{position:relative}
+.bon-eyebrow{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.bon-for{font-family:var(--serif);font-size:clamp(1.2rem,2.4vw,1.9rem);line-height:1.2;margin:8px 0 10px}
+.bon-for b{font-weight:600;color:var(--accent-ink)}
+.bon-title{font-family:var(--serif);font-style:italic;font-size:clamp(.95rem,1.5vw,1.15rem);color:var(--ink-2);line-height:1.3}
+.bon-mot{font-family:var(--serif);font-style:italic;font-size:clamp(.85rem,1.3vw,1rem);color:var(--ink);margin-top:12px;line-height:1.4}
+.bon-de{font-size:clamp(.78rem,1.1vw,.9rem);color:var(--ink-2);margin-top:8px;font-weight:600}
+.bon-foot{font-size:clamp(.66rem,.95vw,.8rem);color:var(--ink-3);margin-top:16px;line-height:1.45}
+.bon-foot span{letter-spacing:.06em}
+@media(max-width:980px){.profiles{grid-template-columns:1fr 1fr}.bon-grid{grid-template-columns:1fr;gap:34px}.bon-preview{position:static}}
+@media(max-width:700px){.cat-grid.cat-3{grid-template-columns:1fr 1fr;gap:26px 16px}.profiles{grid-template-columns:1fr}.coffret{grid-template-columns:1fr;gap:18px;padding:20px}}
+@media print{
+    @page{size:A4 landscape;margin:12mm}
+    body *{visibility:hidden}
+    .bon-card,.bon-card *{visibility:visible}
+    .bon-card{position:absolute;left:0;top:0;width:100%;box-shadow:none;border-color:#ccc}
+    .bon-for{font-size:30pt}.bon-title{font-size:16pt}.bon-mot{font-size:14pt}.bon-de{font-size:12pt}.bon-foot{font-size:10pt}.bon-eyebrow{font-size:10pt}
+    .noel-band,.site-header{display:none}
+}
