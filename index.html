@@ -276,6 +276,7 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
+   {"@type": "Question", "name": "Quel livre choisir pour mon enfant ?", "acceptedAnswer": {"@type": "Answer", "text": "Partez de son âge et de ce qu’il aime. Notre petit questionnaire propose en trois questions les livres qui lui ressemblent ; nos pages 3-5 ans, 6-8 ans et 9-12 ans donnent nos conseils âge par âge."}},
    {
     "@type": "Question",
     "name": "Mon enfant n’aime pas lire. Par quoi commencer ?",
@@ -289,7 +290,7 @@
     "name": "Les livres sont-ils tous illustrés en couleurs ?",
     "acceptedAnswer": {
      "@type": "Answer",
-     "text": "Oui. Tous nos livres sont imprimés en couleurs, au format broché, avec au minimum une illustration par double page — et le plus souvent une par page."
+     "text": "Oui. Tous nos livres sont imprimés en couleurs, au format broché, avec au minimum une illustration par double page, et le plus souvent une par page."
     }
    },
    {
@@ -305,7 +306,7 @@
     "name": "Qu’est-ce que l’enfant apprend en lisant ?",
     "acceptedAnswer": {
      "@type": "Answer",
-     "text": "Beaucoup, sans s’en rendre compte. Chaque roman de Gaspard se passe à une époque réelle — Sioux, Marquises, Brésil colonial — et les encyclopédies répondent à de vraies questions avec des réponses exactes, vérifiées et formulées pour son âge. L’apprentissage vient avec le plaisir, jamais à sa place."
+     "text": "Beaucoup, sans s’en rendre compte. Chaque roman de Gaspard se passe à une époque réelle (Sioux, Marquises, Brésil colonial), et les encyclopédies répondent à de vraies questions avec des réponses exactes, vérifiées et formulées pour son âge. L’apprentissage vient avec le plaisir, jamais à sa place."
     }
    },
    {
@@ -353,8 +354,23 @@
         <div>
             <span class="eyebrow">Livres illustrés pour les 3-12 ans</span>
             <h1>Des livres que les enfants <em>finissent.</em></h1>
-            <p class="lead">Une maison d’édition familiale. Des romans d’aventure, des encyclopédies qui répondent aux vrais « pourquoi » et des albums tendres, écrits et illustrés pour donner le goût de lire — sans jamais faire l’école.</p>
+            <p class="lead">Une maison d’édition familiale. Des romans d’aventure, des encyclopédies qui répondent aux vrais « pourquoi » et des albums tendres, écrits et illustrés pour donner le goût de lire, sans jamais faire l’école.</p>
             <a class="hero-byline" href="#auteurs"><picture><source type="image/webp" srcset="images/auteurs-michele-vincent-chevalier-portrait-400.webp"><img src="images/auteurs-michele-vincent-chevalier-portrait-400.jpg" alt="" width="48" height="48"></picture><span>Par <b>Michèle et Vincent Chevalier</b>, une mère et son fils</span></a>
+            <div class="age-picker" data-v2="accueil">
+                <div class="ap-chips" role="group" aria-label="Choisir un livre selon l’âge"><span>Mon enfant a</span><a href="livres-3-5-ans.html" data-age="a35" aria-expanded="false">3-5 ans</a><a href="livres-6-8-ans.html" data-age="a68" aria-expanded="false">6-8 ans</a><a href="livres-9-12-ans.html" data-age="a912" aria-expanded="false">9-12 ans</a><a href="quel-livre-choisir.html" class="ap-quiz">Je ne sais pas</a></div>
+                <div class="ap-group" id="a35" hidden>
+                    <div class="minis"><a class="mini" href="livre/rose-la-petite-licorne.html"><picture><source type="image/webp" srcset="images/image-8-240.webp"><img src="images/image-8.jpg" alt="Rose, la petite licorne qui ne brillait pas" width="120" height="180" loading="lazy"></picture><span>Rose, la petite licorne qui ne brillait pas</span></a><a class="mini" href="livre/100-licornes.html"><picture><source type="image/webp" srcset="images/cover-100-licornes-240.webp"><img src="images/cover-100-licornes.jpg" alt="100 % Licornes" width="120" height="180" loading="lazy"></picture><span>100 % Licornes</span></a><a class="mini" href="livre/100-pourquoi-des-dinosaures.html"><picture><source type="image/webp" srcset="images/cover-100-pourquoi-dinosaures-240.webp"><img src="images/cover-100-pourquoi-dinosaures.jpg" alt="100 Pourquoi des Dinosaures" width="120" height="180" loading="lazy"></picture><span>100 Pourquoi des Dinosaures</span></a></div>
+                    <p><a class="link arrow" href="livres-3-5-ans.html">Tous nos livres 3-5 ans</a></p>
+                </div>
+                <div class="ap-group" id="a68" hidden>
+                    <div class="minis"><a class="mini" href="livre/gaspard-voyageur-du-temps.html"><picture><source type="image/webp" srcset="images/image-3-240.webp"><img src="images/image-3.jpg" alt="Voyageur du temps" width="120" height="180" loading="lazy"></picture><span>Voyageur du temps</span></a><a class="mini" href="livre/c-est-qui-le-plus-fort.html"><picture><source type="image/webp" srcset="images/cover-cqpf-240.webp"><img src="images/cover-cqpf.jpg" alt="C’est qui le plus fort ? 30 duels d’animaux" width="120" height="180" loading="lazy"></picture><span>C’est qui le plus fort ? 30 duels d’animaux</span></a><a class="mini" href="livre/metiers-secrets-petites-betes.html"><picture><source type="image/webp" srcset="images/cover-metiers-secrets-240.webp"><img src="images/cover-metiers-secrets.jpg" alt="Les métiers secrets des petites bêtes du jardin" width="120" height="180" loading="lazy"></picture><span>Les métiers secrets des petites bêtes du jardin</span></a></div>
+                    <p><a class="link arrow" href="livres-6-8-ans.html">Tous nos livres 6-8 ans</a></p>
+                </div>
+                <div class="ap-group" id="a912" hidden>
+                    <div class="minis"><a class="mini" href="livre/tu-paries-99-defis.html"><picture><source type="image/webp" srcset="images/cover-tu-paries-240.webp"><img src="images/cover-tu-paries.jpg" alt="TU PARIES ? 99 défis pour battre les grands" width="120" height="180" loading="lazy"></picture><span>TU PARIES ? 99 défis pour battre les grands</span></a><a class="mini" href="livre/piege-dans-le-titanic.html"><picture><source type="image/webp" srcset="images/cover-titanic-240.webp"><img src="images/cover-titanic.jpg" alt="Piégé dans le Titanic" width="120" height="180" loading="lazy"></picture><span>Piégé dans le Titanic</span></a><a class="mini" href="livre/gaspard-le-grand-voyage-integrale.html"><picture><source type="image/webp" srcset="images/cover-gaspard-integrale-240.webp"><img src="images/cover-gaspard-integrale.jpg" alt="Gaspard, 10 ans : Le Grand Voyage" width="120" height="180" loading="lazy"></picture><span>Gaspard, 10 ans : Le Grand Voyage</span></a></div>
+                    <p><a class="link arrow" href="livres-9-12-ans.html">Tous nos livres 9-12 ans</a></p>
+                </div>
+            </div>
             <div class="hero-actions">
                 <a class="btn" href="#catalogue">Voir le catalogue</a>
                 <a class="link arrow" href="#offert">Recevoir un livre offert</a>
@@ -382,260 +398,39 @@
     <div class="wrap">
         <div class="section-head">
             <div>
-                <span class="eyebrow">Nouveautés 2026</span>
+                <span class="eyebrow">Nouveautés · Noël 2026</span>
                 <h2>Les dernières parutions</h2>
             </div>
-            <a class="link arrow" href="#catalogue">Tout le catalogue</a>
+            <span class="head-links"><a class="link arrow" href="cadeaux-noel-livres-enfants.html">La sélection de Noël</a><a class="link arrow" href="#catalogue">Tout le catalogue</a></span>
         </div>
         <div class="new-grid">
-            <a class="new-item" href="livre/100-licornes.html">
-                <picture><source type="image/webp" srcset="images/cover-100-licornes-480.webp 480w, images/cover-100-licornes.webp 800w" sizes="(max-width:700px) 90vw, 345px"><img src="images/cover-100-licornes.jpg" alt="Couverture — 100 % Licornes, Les Brillounets tome 1" width="600" height="900" loading="lazy"></picture>
+            <a class="new-item" href="livre/tu-paries-99-defis.html">
+                <picture><source type="image/webp" srcset="images/cover-tu-paries-480.webp 480w, images/cover-tu-paries.webp 600w" sizes="(max-width:700px) 90vw, 345px"><img src="images/cover-tu-paries.jpg" alt="Couverture du livre TU PARIES ? 99 défis pour battre les grands" width="600" height="900" loading="lazy"></picture>
                 <div class="meta">
-                    <span class="tag">Dès 3 ans · Coloriage animé · Novembre 2026</span>
-                    <h3>100 % Licornes</h3>
-                    <p>L’enfant colorie une licorne, on prend la page en photo avec l’appli gratuite, et sa licorne devient un dessin animé d’une minute avec SES couleurs. 30 coloriages, 30 dessins animés, 30 jeux.</p>
-                    <div class="row"><span class="muted">Vient de paraître</span><span>14,99 € · Découvrir →</span></div>
-                </div>
-            </a>
-            <a class="new-item" href="livre/piege-dans-le-titanic.html">
-                <picture><source type="image/webp" srcset="images/cover-titanic-480.webp 480w, images/cover-titanic.webp 600w" sizes="(max-width:700px) 90vw, 345px"><img src="images/cover-titanic.jpg" alt="Couverture — Piégé dans le Titanic" width="600" height="900" loading="lazy"></picture>
-                <div class="meta">
-                    <span class="tag">Dès 9 ans · Livre-jeu · Octobre 2026</span>
-                    <h3>Piégé dans le Titanic</h3>
-                    <p>14 avril 1912, l’eau monte. Votre enfant devient Louis, 10 ans, et choisit son chemin pour sortir du naufrage avec sa petite sœur et Moustique, son chien. Dix fins possibles, dix secrets cachés.</p>
+                    <span class="tag">Dès 8 ans · Livre de défis · Novembre 2026</span>
+                    <h3>TU PARIES ? 99 défis pour battre les grands</h3>
+                    <p>99 défis pour battre les grands, et un gage pour chaque perdant. Papa imite une poule, tonton parle en robot jusqu’au dessert. Le cadeau sans écran des 8-12 ans.</p>
                     <div class="row"><span class="muted">Vient de paraître</span><span>12,99 € · Découvrir →</span></div>
                 </div>
             </a>
-            <a class="new-item" href="livre/c-est-qui-le-plus-fort.html">
-                <picture><source type="image/webp" srcset="images/cover-cqpf-480.webp 480w, images/cover-cqpf.webp 600w" sizes="(max-width:700px) 90vw, 345px"><img src="images/cover-cqpf.jpg" alt="Couverture — C’est qui le plus fort ? 30 duels d’animaux" width="600" height="900" loading="lazy"></picture>
+            <a class="new-item" href="livre/gaspard-le-grand-voyage-integrale.html">
+                <picture><source type="image/webp" srcset="images/cover-gaspard-integrale-480.webp 480w, images/cover-gaspard-integrale.webp 600w" sizes="(max-width:700px) 90vw, 345px"><img src="images/cover-gaspard-integrale.jpg" alt="Couverture du livre Gaspard, 10 ans : Le Grand Voyage" width="600" height="900" loading="lazy"></picture>
                 <div class="meta">
-                    <span class="tag">Dès 7 ans · Livre-jeu · Octobre 2026</span>
-                    <h3>C’est qui le plus fort ? 30 duels d’animaux</h3>
-                    <p>Ours polaire ou grizzly ? Orque ou grand requin blanc ? L’enfant parie, tourne la page et découvre la vraie réponse, le plus souvent observée dans la nature. Le jeu vidéo du livre est déjà en ligne, gratuit.</p>
-                    <div class="row"><span class="muted">Vient de paraître</span><span>14,77 € · Découvrir →</span></div>
+                    <span class="tag">8-12 ans · Intégrale reliée · Octobre 2026</span>
+                    <h3>Gaspard, 10 ans : Le Grand Voyage</h3>
+                    <p>Les cinq aventures de Gaspard dans un seul beau livre relié, tout en couleur : 396 pages, et 15 € de moins que les cinq tomes séparés.</p>
+                    <div class="row"><span class="muted">Vient de paraître</span><span>60,00 € · Découvrir →</span></div>
                 </div>
             </a>
-        </div>
-    </div>
-</section>
-
-<!-- ===== CATALOGUE ===== -->
-<section id="catalogue" style="padding-top:0">
-    <div class="wrap">
-        <div class="section-head">
-            <div>
-                <span class="eyebrow">Catalogue</span>
-                <h2>Vingt-cinq livres, classés par âge</h2>
-                <p>Chaque livre est imprimé en couleurs (le livre de coloriage, en noir et blanc), au format broché, et disponible sur Amazon.fr. Les âges indiqués sont ceux pour lesquels le texte a été écrit ; les plus jeunes profitent des histoires en lecture partagée.</p>
-            </div>
-        </div>
-
-        <div class="age-head" id="des-3-ans"><h3>Dès 3 ans</h3><span>Albums et premières encyclopédies — à lire ensemble, puis seul</span><span class="age-links"><a class="link arrow" href="livres-3-5-ans.html">Bien choisir pour les 3-5 ans</a></span></div>
-        <div class="cat-grid">
-            <article class="book">
-                <a class="cover" href="livre/100-licornes.html"><picture><source type="image/webp" srcset="images/cover-100-licornes-240.webp 240w, images/cover-100-licornes-480.webp 480w, images/cover-100-licornes.webp 800w" sizes="(max-width:700px) 45vw, 260px"><img src="images/cover-100-licornes.jpg" alt="Couverture — 100 % Licornes, Les Brillounets tome 1" width="600" height="900" loading="lazy"></picture></a>
-                <span class="tag">Coloriage animé · Nouveau</span>
-                <h3><a href="livre/100-licornes.html" style="text-decoration:none;color:inherit">100 % Licornes</a></h3>
-                <p>L’enfant colorie une licorne, on prend la page en photo avec l’appli gratuite, et sa licorne devient un dessin animé avec SES couleurs. 30 coloriages, 30 dessins animés, 30 jeux. Pour les 3-6 ans.</p>
-                <div class="row"><span class="stars">★★★★★<small>4,7 · 15 avis</small></span><span class="price">14,99 €</span></div>
-                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/100-licornes.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0HQZ2CGWB" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
-            </article>
-            <article class="book">
-                <a class="cover" href="livre/rose-la-petite-licorne.html"><picture><source type="image/webp" srcset="images/image-8-240.webp 240w, images/image-8-480.webp 480w, images/image-8.webp 800w" sizes="(max-width:700px) 45vw, 260px"><img src="images/image-8.jpg" alt="Couverture — Rose, la petite licorne qui ne brillait pas" width="600" height="900" loading="lazy"></picture></a>
-                <span class="tag">Album illustré</span>
-                <h3><a href="livre/rose-la-petite-licorne.html" style="text-decoration:none;color:inherit">Rose, la petite licorne qui ne brillait pas</a></h3>
-                <p>Rose refuse de briller, jusqu’au jour où elle découvre sa propre magie. Une histoire douce sur l’acceptation de soi.</p>
-                <div class="row"><span class="stars">★★★★☆<small>4,5 · 219 avis</small></span><span class="price">12,99 €</span></div>
-                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/rose-la-petite-licorne.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0DJD7LT4G" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
-            </article>
-            <article class="book">
-                <a class="cover" href="livre/100-pourquoi-des-dinosaures.html"><picture><source type="image/webp" srcset="images/cover-100-pourquoi-dinosaures-240.webp 240w, images/cover-100-pourquoi-dinosaures-480.webp 480w, images/cover-100-pourquoi-dinosaures.webp 600w" sizes="(max-width:700px) 45vw, 260px"><img src="images/cover-100-pourquoi-dinosaures.jpg" alt="Couverture — 100 Pourquoi des Dinosaures" width="600" height="900" loading="lazy"></picture></a>
-                <span class="tag">Encyclopédie · Tome 2</span>
-                <h3><a href="livre/100-pourquoi-des-dinosaures.html" style="text-decoration:none;color:inherit">100 Pourquoi des Dinosaures</a></h3>
-                <p>Cent questions-réponses simples, drôles et exactes sur les dinosaures. Dès 3 ans, en lecture partagée.</p>
-                <div class="row"><span class="stars">★★★★★<small>4,6 · 11 avis</small></span><span class="price">12,99 €</span></div>
-                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/100-pourquoi-des-dinosaures.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0H886LMFY" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
-            </article>
-            <article class="book">
-                <a class="cover" href="livre/100-pourquoi.html"><picture><source type="image/webp" srcset="images/cover-100-pourquoi-240.webp 240w, images/cover-100-pourquoi-480.webp 480w, images/cover-100-pourquoi.webp 600w" sizes="(max-width:700px) 45vw, 260px"><img src="images/cover-100-pourquoi.jpg" alt="Couverture — 100 Pourquoi : Ma Première Encyclopédie" width="600" height="900" loading="lazy"></picture></a>
-                <span class="tag">Encyclopédie · Tome 1</span>
-                <h3><a href="livre/100-pourquoi.html" style="text-decoration:none;color:inherit">100 Pourquoi : Ma Première Encyclopédie</a></h3>
-                <p>Animaux, espace, corps, nature : cent vraies questions d’enfants, cent réponses courtes et justes. Avec Pip la souris à retrouver.</p>
-                <div class="row"><span class="stars">★★★★☆<small>4,3 · 31 avis</small></span><span class="price">12,99 €</span></div>
-                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/100-pourquoi.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0H4JCLJT9" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
-            </article>
-            <article class="book">
-                <a class="cover" href="livre/pour-toujours-dans-mon-coeur-petite-girafe.html"><picture><source type="image/webp" srcset="images/image-9-240.webp 240w, images/image-9-480.webp 480w, images/image-9.webp 800w" sizes="(max-width:700px) 45vw, 260px"><img src="images/image-9.jpg" alt="Couverture — Pour toujours dans mon cœur, Petite girafe" width="600" height="900" loading="lazy"></picture></a>
-                <span class="tag">Album illustré</span>
-                <h3><a href="livre/pour-toujours-dans-mon-coeur-petite-girafe.html" style="text-decoration:none;color:inherit">Pour toujours dans mon cœur, Petite girafe</a></h3>
-                <p>Tissaïa la petite girafe découvre la savane. Un album tendre à lire avant la nuit.</p>
-                <div class="row"><span class="stars">★★★★☆<small>4,3 · 152 avis</small></span><span class="price">11,95 €</span></div>
-                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/pour-toujours-dans-mon-coeur-petite-girafe.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0D36H833M" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
-            </article>
-            <article class="book">
-                <a class="cover" href="livre/une-histoire-et-au-lit.html"><picture><source type="image/webp" srcset="images/image-10-240.webp 240w, images/image-10-480.webp 480w, images/image-10.webp 800w" sizes="(max-width:700px) 45vw, 260px"><img src="images/image-10.jpg" alt="Couverture — Une histoire… et au lit !" width="600" height="900" loading="lazy"></picture></a>
-                <span class="tag">Histoires du soir</span>
-                <h3><a href="livre/une-histoire-et-au-lit.html" style="text-decoration:none;color:inherit">Une histoire… et au lit !</a></h3>
-                <p>Sept histoires courtes, drôles et tendres, une pour chaque soir de la semaine.</p>
-                <div class="row"><span class="stars">★★★★☆<small>4,5 · 78 avis</small></span><span class="price">11,95 €</span></div>
-                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/une-histoire-et-au-lit.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0F5PWMFSJ" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
-            </article>
-            <article class="book">
-                <a class="cover" href="livre/frisson-le-petit-manchot.html"><picture><source type="image/webp" srcset="images/image-11-240.webp 240w, images/image-11-480.webp 480w, images/image-11.webp 800w" sizes="(max-width:700px) 45vw, 260px"><img src="images/image-11.jpg" alt="Couverture — Frisson, le petit manchot qui n&#x27;aimait pas le froid" width="600" height="900" loading="lazy"></picture></a>
-                <span class="tag">Album illustré</span>
-                <h3><a href="livre/frisson-le-petit-manchot.html" style="text-decoration:none;color:inherit">Frisson, le petit manchot qui n’aimait pas le froid</a></h3>
-                <p>Un petit manchot frileux, une banquise, et beaucoup de courage. Sur l’amitié, pour les 4-8 ans.</p>
-                <div class="row"><span class="stars">★★★★☆<small>4,2 · 59 avis</small></span><span class="price">12,99 €</span></div>
-                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/frisson-le-petit-manchot.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0G4DKT2SR" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
-            </article>
-            <article class="book">
-                <a class="cover" href="livre/mon-livre-anime-des-animaux-rigolos.html"><picture><source type="image/webp" srcset="images/image-15-240.webp 240w, images/image-15-480.webp 480w, images/image-15.webp 800w" sizes="(max-width:700px) 45vw, 260px"><img src="images/image-15.jpg" alt="Couverture — Mon Livre Animé des Animaux Rigolos" width="600" height="900" loading="lazy"></picture></a>
-                <span class="tag">Livre animé</span>
-                <h3><a href="livre/mon-livre-anime-des-animaux-rigolos.html" style="text-decoration:none;color:inherit">Mon Livre Animé des Animaux Rigolos</a></h3>
-                <p>Les animaux les plus étonnants de la planète, à faire bouger page après page.</p>
-                <div class="row"><span class="stars">★★★★★<small>4,8 · 25 avis</small></span><span class="price">14,99 €</span></div>
-                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/mon-livre-anime-des-animaux-rigolos.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0FTTVMC4F" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
-            </article>
-        </div>
-
-        <div class="age-head" id="des-7-ans"><h3>Dès 6 ans</h3><span>Romans illustrés, documentaires et BD — pour lire seul</span><span class="age-links"><a class="link" href="livres-6-8-ans.html">Les 6-8 ans</a> · <a class="link" href="livres-9-12-ans.html">Les 9-12 ans</a> · <a class="link" href="serie/gaspard-10-ans.html">La série Gaspard</a></span></div>
-        <div class="cat-grid">
-            <article class="book">
-                <a class="cover" href="livre/piege-dans-le-titanic.html"><picture><source type="image/webp" srcset="images/cover-titanic-240.webp 240w, images/cover-titanic-480.webp 480w, images/cover-titanic.webp 600w" sizes="(max-width:700px) 45vw, 260px"><img src="images/cover-titanic.jpg" alt="Couverture — Piégé dans le Titanic" width="600" height="900" loading="lazy"></picture></a>
-                <span class="tag">Dès 9 ans · Livre-jeu · Nouveau</span>
-                <h3><a href="livre/piege-dans-le-titanic.html" style="text-decoration:none;color:inherit">Piégé dans le Titanic</a></h3>
-                <p>À bord du Titanic, l’enfant devient Louis, 10 ans, et choisit son chemin pour échapper au naufrage. Dix fins, dix secrets cachés. Pour les 9-11 ans.</p>
-                <div class="row"><span class="stars">★★★★★<small>5,0 · 12 avis</small></span><span class="price">12,99 €</span></div>
-                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/piege-dans-le-titanic.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0HNKVC1NG" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
-            </article>
-            <article class="book">
-                <a class="cover" href="livre/c-est-qui-le-plus-fort.html"><picture><source type="image/webp" srcset="images/cover-cqpf-240.webp 240w, images/cover-cqpf-480.webp 480w, images/cover-cqpf.webp 600w" sizes="(max-width:700px) 45vw, 260px"><img src="images/cover-cqpf.jpg" alt="Couverture — C’est qui le plus fort ? 30 duels d’animaux" width="600" height="900" loading="lazy"></picture></a>
-                <span class="tag">Dès 7 ans · Livre-jeu · Nouveau</span>
-                <h3><a href="livre/c-est-qui-le-plus-fort.html" style="text-decoration:none;color:inherit">C’est qui le plus fort ? 30 duels d’animaux</a></h3>
-                <p>Trente duels d’animaux : l’enfant parie, tourne la page et découvre la vraie réponse, le plus souvent observée dans la nature. Pour les 7-11 ans.</p>
-                <div class="row"><span class="stars">★★★★★<small>4,9 · 15 avis</small></span><span class="price">14,77 €</span></div>
-                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/c-est-qui-le-plus-fort.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0HM784C2B" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
-            </article>
-            <article class="book">
-                <a class="cover" href="livre/tu-paries-99-defis.html"><picture><source type="image/webp" srcset="images/cover-tu-paries-240.webp 240w, images/cover-tu-paries-480.webp 480w, images/cover-tu-paries.webp 600w" sizes="(max-width:700px) 45vw, 260px"><img src="images/cover-tu-paries.jpg" alt="Couverture du livre TU PARIES ? 99 défis pour battre les grands" width="600" height="900" loading="lazy"></picture></a>
-                <span class="tag">Dès 8 ans · Livre de défis · Nouveau</span>
-                <h3><a href="livre/tu-paries-99-defis.html" style="text-decoration:none;color:inherit">TU PARIES ? 99 défis pour battre les grands</a></h3>
-                <p>99 défis pour battre les grands, et un gage pour chaque perdant : papa imite une poule, tonton parle en robot. Zéro écran. Pour les 8-12 ans.</p>
-                <div class="row"><span class="muted" style="font-size:.85rem">Vient de paraître</span><span class="price">12,99 €</span></div>
-                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/tu-paries-99-defis.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0HSS9RS66" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
-            </article>
-            <article class="book">
-                <a class="cover" href="livre/battles-d-aura.html"><picture><source type="image/webp" srcset="images/cover-battles-d-aura-240.webp 240w, images/cover-battles-d-aura-480.webp 480w, images/cover-battles-d-aura.webp 600w" sizes="(max-width:700px) 45vw, 260px"><img src="images/cover-battles-d-aura.jpg" alt="Couverture du livre Battles d’aura" width="600" height="900" loading="lazy"></picture></a>
-                <span class="tag">Dès 9 ans · Livre-jeu · Nouveau</span>
-                <h3><a href="livre/battles-d-aura.html" style="text-decoration:none;color:inherit">Battles d’aura</a></h3>
-                <p>Le livre-jeu du six-seven : une BD avec Maya et Léo, 25 gestes expliqués pas à pas, 16 jeux et un grand tournoi. Debout, sans écran. Pour les 9-12 ans.</p>
-                <div class="row"><span class="muted" style="font-size:.85rem">Vient de paraître</span><span class="price">12,99 €</span></div>
-                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/battles-d-aura.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0HQWH3TFP" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
-            </article>
-            <article class="book">
-                <a class="cover" href="livre/metiers-secrets-petites-betes.html"><picture><source type="image/webp" srcset="images/cover-metiers-secrets-240.webp 240w, images/cover-metiers-secrets-480.webp 480w, images/cover-metiers-secrets.webp 600w" sizes="(max-width:700px) 45vw, 260px"><img src="images/cover-metiers-secrets.jpg" alt="Couverture — Les métiers secrets des petites bêtes du jardin" width="600" height="900" loading="lazy"></picture></a>
-                <span class="tag">Dès 6 ans · Documentaire · Nouveau</span>
-                <h3><a href="livre/metiers-secrets-petites-betes.html" style="text-decoration:none;color:inherit">Les métiers secrets des petites bêtes du jardin</a></h3>
-                <p>Trente petites bêtes du jardin présentées par leur métier : la taupe conductrice de métro, la coccinelle commandante anti-pucerons, le crapaud vigile de nuit. Pour les 6-9 ans.</p>
-                <div class="row"><span class="stars">★★★★★<small>4,6 · 20 avis</small></span><span class="price">12,99 €</span></div>
-                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/metiers-secrets-petites-betes.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0HKMDS52L" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
-            </article>
-            <article class="book">
-                <a class="cover" href="livre/gaspard-voyageur-du-temps.html"><picture><source type="image/webp" srcset="images/image-3-240.webp 240w, images/image-3-480.webp 480w, images/image-3.webp 800w" sizes="(max-width:700px) 45vw, 260px"><img src="images/image-3.jpg" alt="Couverture — Voyageur du temps" width="600" height="900" loading="lazy"></picture></a>
-                <span class="tag">Gaspard, 10 ans · Tome 1</span>
-                <h3><a href="livre/gaspard-voyageur-du-temps.html" style="text-decoration:none;color:inherit">Voyageur du temps</a></h3>
-                <p>Grâce à une montre magique, Gaspard traverse les âges : préhistoire, Égypte antique, Japon féodal. Pour les 6-11 ans.</p>
-                <div class="row"><span class="stars">★★★★☆<small>4,5 · 309 avis</small></span><span class="price">14,99 €</span></div>
-                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/gaspard-voyageur-du-temps.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0F9SXN6LG" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
-            </article>
-            <article class="book">
-                <a class="cover" href="livre/gaspard-la-legende-du-bison-blanc.html"><picture><source type="image/webp" srcset="images/image-4-240.webp 240w, images/image-4-480.webp 480w, images/image-4.webp 800w" sizes="(max-width:700px) 45vw, 260px"><img src="images/image-4.jpg" alt="Couverture — La Légende du Bison Blanc" width="600" height="900" loading="lazy"></picture></a>
-                <span class="tag">Gaspard, 10 ans · Tome 2</span>
-                <h3><a href="livre/gaspard-la-legende-du-bison-blanc.html" style="text-decoration:none;color:inherit">La Légende du Bison Blanc</a></h3>
-                <p>Vivre comme un jeune Sioux et partir sur la trace du Bison Blanc pour sauver la tribu.</p>
-                <div class="row"><span class="stars">★★★★☆<small>4,5 · 196 avis</small></span><span class="price">14,99 €</span></div>
-                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/gaspard-la-legende-du-bison-blanc.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0F9P8DGYV" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
-            </article>
-            <article class="book">
-                <a class="cover" href="livre/gaspard-au-dela-de-l-ocean.html"><picture><source type="image/webp" srcset="images/image-5-240.webp 240w, images/image-5-480.webp 480w, images/image-5.webp 800w" sizes="(max-width:700px) 45vw, 260px"><img src="images/image-5.jpg" alt="Couverture — Au-delà de l&#x27;océan" width="600" height="900" loading="lazy"></picture></a>
-                <span class="tag">Gaspard, 10 ans · Tome 3</span>
-                <h3><a href="livre/gaspard-au-dela-de-l-ocean.html" style="text-decoration:none;color:inherit">Au-delà de l’océan</a></h3>
-                <p>Cap sur les îles Marquises, bien avant les premiers explorateurs, avec Tahia, la fille du chef.</p>
-                <div class="row"><span class="stars">★★★★☆<small>4,4 · 119 avis</small></span><span class="price">14,99 €</span></div>
-                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/gaspard-au-dela-de-l-ocean.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0F9DX17MV" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
-            </article>
-            <article class="book">
-                <a class="cover" href="livre/gaspard-les-graines-de-la-liberte.html"><picture><source type="image/webp" srcset="images/image-6-240.webp 240w, images/image-6-480.webp 480w, images/image-6.webp 800w" sizes="(max-width:700px) 45vw, 260px"><img src="images/image-6.jpg" alt="Couverture — Les Graines de la Liberté" width="600" height="900" loading="lazy"></picture></a>
-                <span class="tag">Gaspard, 10 ans · Tome 4</span>
-                <h3><a href="livre/gaspard-les-graines-de-la-liberte.html" style="text-decoration:none;color:inherit">Les Graines de la Liberté</a></h3>
-                <p>Dans une plantation du Brésil colonial, Gaspard se lie avec Joachim, fils d’esclave. Une aventure sur la liberté.</p>
-                <div class="row"><span class="stars">★★★★☆<small>3,9 · 78 avis</small></span><span class="price">14,99 €</span></div>
-                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/gaspard-les-graines-de-la-liberte.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0F8VGYNL3" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
-            </article>
-            <article class="book">
-                <a class="cover" href="livre/gaspard-le-secret-de-la-montre-magique.html"><picture><source type="image/webp" srcset="images/image-7-240.webp 240w, images/image-7-480.webp 480w, images/image-7.webp 800w" sizes="(max-width:700px) 45vw, 260px"><img src="images/image-7.jpg" alt="Couverture — Le Secret de la Montre Magique" width="600" height="900" loading="lazy"></picture></a>
-                <span class="tag">Gaspard, 10 ans · Tome 5</span>
-                <h3><a href="livre/gaspard-le-secret-de-la-montre-magique.html" style="text-decoration:none;color:inherit">Le Secret de la Montre Magique</a></h3>
-                <p>Gaspard remonte les siècles et rencontre ses ancêtres. Le mystère de la montre, enfin.</p>
-                <div class="row"><span class="stars">★★★★★<small>4,8 · 39 avis</small></span><span class="price">14,99 €</span></div>
-                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/gaspard-le-secret-de-la-montre-magique.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0FT7ZVY8M" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
-            </article>
-            <article class="book">
-                <a class="cover" href="livre/gaspard-le-grand-voyage-integrale.html"><picture><source type="image/webp" srcset="images/cover-gaspard-integrale-240.webp 240w, images/cover-gaspard-integrale-480.webp 480w, images/cover-gaspard-integrale.webp 600w" sizes="(max-width:700px) 45vw, 260px"><img src="images/cover-gaspard-integrale.jpg" alt="Couverture du livre Gaspard, 10 ans : Le Grand Voyage" width="600" height="900" loading="lazy"></picture></a>
-                <span class="tag">Gaspard, 10 ans · Intégrale reliée · Nouveau</span>
-                <h3><a href="livre/gaspard-le-grand-voyage-integrale.html" style="text-decoration:none;color:inherit">Gaspard, 10 ans : Le Grand Voyage</a></h3>
-                <p>Les cinq aventures de Gaspard dans un seul livre relié, tout en couleur : 396 pages, 15 € de moins que les cinq tomes achetés séparément. Pour les 8-12 ans.</p>
-                <div class="row"><span class="muted" style="font-size:.85rem">Vient de paraître</span><span class="price">60,00 €</span></div>
-                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/gaspard-le-grand-voyage-integrale.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0HPK4ZGS7" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
-            </article>
-            <article class="book">
-                <a class="cover" href="livre/guide-de-survie-des-enfants-debrouillards.html"><picture><source type="image/webp" srcset="images/cover-guide-survie-240.webp 240w, images/cover-guide-survie-480.webp 480w, images/cover-guide-survie.webp 600w" sizes="(max-width:700px) 45vw, 260px"><img src="images/cover-guide-survie.jpg" alt="Couverture — Le Guide de survie des enfants débrouillards" width="600" height="900" loading="lazy"></picture></a>
-                <span class="tag">Documentaire</span>
-                <h3><a href="livre/guide-de-survie-des-enfants-debrouillards.html" style="text-decoration:none;color:inherit">Le Guide de survie des enfants débrouillards</a></h3>
-                <p>Soixante astuces vraies pour se débrouiller dans la nature, avec Mila, Tom et Boussole le chien.</p>
-                <div class="row"><span class="stars">★★★★☆<small>4,5 · 13 avis</small></span><span class="price">12,99 €</span></div>
-                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/guide-de-survie-des-enfants-debrouillards.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0H6V9W53D" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
-            </article>
-            <article class="book">
-                <a class="cover" href="livre/50-erreurs-geniales.html"><picture><source type="image/webp" srcset="images/image-14-240.webp 240w, images/image-14-480.webp 480w, images/image-14.webp 800w" sizes="(max-width:700px) 45vw, 260px"><img src="images/image-14.jpg" alt="Couverture — 50 Erreurs Géniales qui ont changé le monde" width="600" height="900" loading="lazy"></picture></a>
-                <span class="tag">Documentaire</span>
-                <h3><a href="livre/50-erreurs-geniales.html" style="text-decoration:none;color:inherit">50 Erreurs Géniales qui ont changé le monde</a></h3>
-                <p>Le roquefort, le stéthoscope, la pénicilline : cinquante découvertes nées d’une erreur. Pour les 7-12 ans.</p>
-                <div class="row"><span class="stars">★★★★☆<small>4,2 · 78 avis</small></span><span class="price">12,99 €</span></div>
-                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/50-erreurs-geniales.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0FTS6HJJ9" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
-            </article>
-            <article class="book">
-                <a class="cover" href="livre/50-erreurs-monumentales.html"><picture><source type="image/webp" srcset="images/cover-50-erreurs-histoire-240.webp 240w, images/cover-50-erreurs-histoire-480.webp 480w, images/cover-50-erreurs-histoire.webp 600w" sizes="(max-width:700px) 45vw, 260px"><img src="images/cover-50-erreurs-histoire.jpg" alt="Couverture — 50 Erreurs monumentales qui ont changé l’Histoire" width="600" height="900" loading="lazy"></picture></a>
-                <span class="tag">Documentaire</span>
-                <h3><a href="livre/50-erreurs-monumentales.html" style="text-decoration:none;color:inherit">50 Erreurs monumentales qui ont changé l’Histoire</a></h3>
-                <p>Colomb qui se trompe de continent, la tour de Pise qui penche : cinquante boulettes vraies de l’Histoire. Pour les 7-12 ans.</p>
-                <div class="row"><span class="stars" style="color:var(--ink-3)"><small>Nouveauté</small></span><span class="price">12,99 €</span></div>
-                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/50-erreurs-monumentales.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0HS8MT9X2" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
-            </article>
-            <article class="book">
-                <a class="cover" href="livre/50-erreurs-animaux.html"><picture><source type="image/webp" srcset="images/cover-50-erreurs-animaux-240.webp 240w, images/cover-50-erreurs-animaux-480.webp 480w, images/cover-50-erreurs-animaux.webp 600w" sizes="(max-width:700px) 45vw, 260px"><img src="images/cover-50-erreurs-animaux.jpg" alt="Couverture — 50 Erreurs que tout le monde croit sur les animaux" width="600" height="900" loading="lazy"></picture></a>
-                <span class="tag">Documentaire</span>
-                <h3><a href="livre/50-erreurs-animaux.html" style="text-decoration:none;color:inherit">50 Erreurs que tout le monde croit sur les animaux</a></h3>
-                <p>Le poisson rouge qui oublie tout, le taureau qui déteste le rouge : cinquante idées reçues démontées. Pour les 7-12 ans.</p>
-                <div class="row"><span class="stars" style="color:var(--ink-3)"><small>Nouveauté</small></span><span class="price">12,99 €</span></div>
-                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/50-erreurs-animaux.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0HS7ZPN7Q" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
-            </article>
-            <article class="book">
-                <a class="cover" href="livre/incroyapedia.html"><picture><source type="image/webp" srcset="images/cover-incroyapedia-240.webp 240w, images/cover-incroyapedia-480.webp 480w, images/cover-incroyapedia.webp 600w" sizes="(max-width:700px) 45vw, 260px"><img src="images/cover-incroyapedia.jpg" alt="Couverture — Incroyapédia : 60 Super-Pouvoirs Réels" width="600" height="900" loading="lazy"></picture></a>
-                <span class="tag">Encyclopédie</span>
-                <h3><a href="livre/incroyapedia.html" style="text-decoration:none;color:inherit">Incroyapédia : 60 Super-Pouvoirs Réels</a></h3>
-                <p>Soixante animaux, soixante super-pouvoirs, et tout est vrai. Pour les 7-11 ans.</p>
-                <div class="row"><span class="stars">★★★★☆<small>4,5 · 17 avis</small></span><span class="price">12,99 €</span></div>
-                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/incroyapedia.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0H3NKTD14" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
-            </article>
-            <article class="book">
-                <a class="cover" href="livre/leo-et-la-loi-de-murphy.html"><picture><source type="image/webp" srcset="images/cover-leo-murphy-240.webp 240w, images/cover-leo-murphy-480.webp 480w, images/cover-leo-murphy.webp 600w" sizes="(max-width:700px) 45vw, 260px"><img src="images/cover-leo-murphy.jpg" alt="Couverture — Léo et la loi de Murphy" width="600" height="900" loading="lazy"></picture></a>
-                <span class="tag">BD humour · dès 8 ans</span>
-                <h3><a href="livre/leo-et-la-loi-de-murphy.html" style="text-decoration:none;color:inherit">Léo et la loi de Murphy</a></h3>
-                <p>Soixante catastrophes hilarantes en BD couleur. Un livre drôle qui apprend à relativiser.</p>
-                <div class="row"><span class="stars">★★★★☆<small>4,3 · 22 avis</small></span><span class="price">12,99 €</span></div>
-                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/leo-et-la-loi-de-murphy.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0GYKRPQLL" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
-            </article>
+            <a class="new-item" href="livre/100-licornes.html">
+                <picture><source type="image/webp" srcset="images/cover-100-licornes-480.webp 480w, images/cover-100-licornes.webp 600w" sizes="(max-width:700px) 90vw, 345px"><img src="images/cover-100-licornes.jpg" alt="Couverture du livre 100 % Licornes" width="600" height="900" loading="lazy"></picture>
+                <div class="meta">
+                    <span class="tag">Dès 3 ans · Coloriage animé · Novembre 2026</span>
+                    <h3>100 % Licornes</h3>
+                    <p>L’enfant colorie une licorne, on prend la page en photo avec l’appli gratuite, et sa licorne devient un dessin animé avec SES couleurs. 30 coloriages, 30 dessins animés.</p>
+                    <div class="row"><span class="muted">Vient de paraître</span><span>14,99 € · Découvrir →</span></div>
+                </div>
+            </a>
         </div>
     </div>
 </section>
@@ -662,23 +457,23 @@
                             <option value="Frisson, le petit manchot qui n'aimait pas le froid">Frisson, le petit manchot qui n’aimait pas le froid</option>
                             <option value="Mon Livre Animé des Animaux Rigolos">Mon Livre Animé des Animaux Rigolos</option>
                             <option value="Une histoire et au lit">Une histoire… et au lit !</option>
-                            <option value="100 Pourquoi Ma Premiere Encyclopedie">100 Pourquoi — Ma Première Encyclopédie</option>
+                            <option value="100 Pourquoi Ma Premiere Encyclopedie">100 Pourquoi : Ma Première Encyclopédie</option>
                             <option value="100 Pourquoi des Dinosaures">100 Pourquoi des Dinosaures</option>
                         </optgroup>
                         <optgroup label="Dès 6 ans">
                             <option value="Les Metiers secrets des petites betes du jardin">Les métiers secrets des petites bêtes du jardin</option>
-                            <option value="Gaspard - Voyageur du temps">Gaspard, 10 ans — Voyageur du temps</option>
-                            <option value="Gaspard - La Legende du Bison Blanc">Gaspard, 10 ans — La Légende du Bison Blanc</option>
-                            <option value="Gaspard - Au-dela de l'ocean">Gaspard, 10 ans — Au-delà de l’océan</option>
-                            <option value="Gaspard - Les Graines de la Liberte">Gaspard, 10 ans — Les Graines de la Liberté</option>
-                            <option value="Gaspard - Le Secret de la Montre Magique">Gaspard, 10 ans — Le Secret de la Montre Magique</option>
+                            <option value="Gaspard - Voyageur du temps">Gaspard, 10 ans : Voyageur du temps</option>
+                            <option value="Gaspard - La Legende du Bison Blanc">Gaspard, 10 ans : La Légende du Bison Blanc</option>
+                            <option value="Gaspard - Au-dela de l'ocean">Gaspard, 10 ans : Au-delà de l’océan</option>
+                            <option value="Gaspard - Les Graines de la Liberte">Gaspard, 10 ans : Les Graines de la Liberté</option>
+                            <option value="Gaspard - Le Secret de la Montre Magique">Gaspard, 10 ans : Le Secret de la Montre Magique</option>
                             <option value="50 Erreurs Geniales qui ont change le monde">50 Erreurs Géniales qui ont changé le monde (tome 1)</option>
                             <option value="50 Erreurs monumentales qui ont change l'Histoire">50 Erreurs monumentales qui ont changé l’Histoire (tome 2)</option>
                             <option value="50 Erreurs que tout le monde croit sur les animaux">50 Erreurs que tout le monde croit sur les animaux (tome 3)</option>
                             <option value="C'est qui le plus fort">C’est qui le plus fort ? 30 duels d’animaux</option>
                             <option value="Piege dans le Titanic">Piégé dans le Titanic (livre-jeu, dès 9 ans)</option>
                             <option value="Le Guide de survie des enfants debrouillards">Le Guide de survie des enfants débrouillards</option>
-                            <option value="Incroyapedia 60 Super-Pouvoirs Reels">Incroyapédia — 60 Super-Pouvoirs Réels</option>
+                            <option value="Incroyapedia 60 Super-Pouvoirs Reels">Incroyapédia : 60 Super-Pouvoirs Réels</option>
                             <option value="Leo et la loi de Murphy">Léo et la loi de Murphy (BD, dès 8 ans)</option>
                         </optgroup>
                     </select>
@@ -699,7 +494,247 @@
                 <h3>Vous avez déjà reçu votre livre</h3>
                 <div class="gift-btns"><a class="btn" id="freeBookAlreadyLink" href="#" target="_blank" rel="noopener" style="display:none">Rouvrir mon livre</a>
                 <a class="btn btn-ghost" id="freeBookAlreadyDl" href="#" download style="display:none">Télécharger le PDF</a></div>
-                <p>Un livre par famille — mais vous pouvez le rouvrir autant de fois que vous voulez. Les autres titres sont sur <a class="link" href="https://www.amazon.fr/stores/author/B0CJ6VJG76" target="_blank" rel="noopener">notre page Amazon</a>.</p>
+                <p>Un livre par famille, mais vous pouvez le rouvrir autant de fois que vous voulez. Les autres titres sont sur <a class="link" href="https://www.amazon.fr/stores/author/B0CJ6VJG76" target="_blank" rel="noopener">notre page Amazon</a>.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== CATALOGUE ===== -->
+<section id="catalogue">
+    <div class="wrap">
+        <div class="section-head">
+            <div>
+                <span class="eyebrow">Catalogue</span>
+                <h2>Vingt-cinq livres, classés par âge</h2>
+                <p>Chaque livre est imprimé en couleurs (le livre de coloriage, en noir et blanc), au format broché, et disponible sur Amazon.fr. Les âges indiqués sont ceux pour lesquels le texte a été écrit ; les plus jeunes profitent des histoires en lecture partagée.</p>
+            </div>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filtrer le catalogue">
+            <button type="button" class="chip is-on" data-filter="tous" aria-pressed="true">Tous</button><button type="button" class="chip" data-filter="albums" aria-pressed="false">Albums</button><button type="button" class="chip" data-filter="romans" aria-pressed="false">Romans et BD</button><button type="button" class="chip" data-filter="docs" aria-pressed="false">Documentaires</button><button type="button" class="chip" data-filter="jeux" aria-pressed="false">Jeux et activités</button>
+        </div>
+
+        <div class="age-head" id="des-3-ans"><h3>Dès 3 ans</h3><span>Albums et premières encyclopédies, à lire ensemble puis seul</span><span class="age-links"><a class="link arrow" href="livres-3-5-ans.html">Bien choisir pour les 3-5 ans</a></span></div>
+        <div class="cat-grid">
+            <article class="book" data-type="jeux">
+                <a class="cover" href="livre/100-licornes.html"><picture><source type="image/webp" srcset="images/cover-100-licornes-240.webp 240w, images/cover-100-licornes-480.webp 480w, images/cover-100-licornes.webp 800w" sizes="(max-width:700px) 45vw, 260px"><img src="images/cover-100-licornes.jpg" alt="Couverture du livre 100 % Licornes, Les Brillounets tome 1" width="600" height="900" loading="lazy"></picture></a>
+                <span class="tag">Coloriage animé · Nouveau</span>
+                <h3><a href="livre/100-licornes.html" style="text-decoration:none;color:inherit">100 % Licornes</a></h3>
+                <p>L’enfant colorie une licorne, on prend la page en photo avec l’appli gratuite, et sa licorne devient un dessin animé avec SES couleurs. 30 coloriages, 30 dessins animés, 30 jeux. Pour les 3-6 ans.</p>
+                <div class="row"><span class="stars">★★★★★<small>4,7 · 15 avis</small></span><span class="price">14,99 €</span></div>
+                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/100-licornes.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0HQZ2CGWB" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
+            </article>
+            <article class="book" data-type="albums">
+                <a class="cover" href="livre/rose-la-petite-licorne.html"><picture><source type="image/webp" srcset="images/image-8-240.webp 240w, images/image-8-480.webp 480w, images/image-8.webp 800w" sizes="(max-width:700px) 45vw, 260px"><img src="images/image-8.jpg" alt="Couverture du livre Rose, la petite licorne qui ne brillait pas" width="600" height="900" loading="lazy"></picture></a>
+                <span class="tag"><b class="best">Notre best-seller</b> · Album illustré</span>
+                <h3><a href="livre/rose-la-petite-licorne.html" style="text-decoration:none;color:inherit">Rose, la petite licorne qui ne brillait pas</a></h3>
+                <p>Rose refuse de briller, jusqu’au jour où elle découvre sa propre magie. Une histoire douce sur l’acceptation de soi.</p>
+                <div class="row"><span class="stars">★★★★☆<small>4,5 · 219 avis</small></span><span class="price">12,99 €</span></div>
+                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/rose-la-petite-licorne.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0DJD7LT4G" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
+            </article>
+            <article class="book" data-type="docs">
+                <a class="cover" href="livre/100-pourquoi-des-dinosaures.html"><picture><source type="image/webp" srcset="images/cover-100-pourquoi-dinosaures-240.webp 240w, images/cover-100-pourquoi-dinosaures-480.webp 480w, images/cover-100-pourquoi-dinosaures.webp 600w" sizes="(max-width:700px) 45vw, 260px"><img src="images/cover-100-pourquoi-dinosaures.jpg" alt="Couverture du livre 100 Pourquoi des Dinosaures" width="600" height="900" loading="lazy"></picture></a>
+                <span class="tag">Encyclopédie · Tome 2</span>
+                <h3><a href="livre/100-pourquoi-des-dinosaures.html" style="text-decoration:none;color:inherit">100 Pourquoi des Dinosaures</a></h3>
+                <p>Cent questions-réponses simples, drôles et exactes sur les dinosaures. Dès 3 ans, en lecture partagée.</p>
+                <div class="row"><span class="stars">★★★★★<small>4,6 · 11 avis</small></span><span class="price">12,99 €</span></div>
+                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/100-pourquoi-des-dinosaures.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0H886LMFY" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
+            </article>
+            <article class="book" data-type="docs">
+                <a class="cover" href="livre/100-pourquoi.html"><picture><source type="image/webp" srcset="images/cover-100-pourquoi-240.webp 240w, images/cover-100-pourquoi-480.webp 480w, images/cover-100-pourquoi.webp 600w" sizes="(max-width:700px) 45vw, 260px"><img src="images/cover-100-pourquoi.jpg" alt="Couverture du livre 100 Pourquoi : Ma Première Encyclopédie" width="600" height="900" loading="lazy"></picture></a>
+                <span class="tag">Encyclopédie · Tome 1</span>
+                <h3><a href="livre/100-pourquoi.html" style="text-decoration:none;color:inherit">100 Pourquoi : Ma Première Encyclopédie</a></h3>
+                <p>Animaux, espace, corps, nature : cent vraies questions d’enfants, cent réponses courtes et justes. Avec Pip la souris à retrouver.</p>
+                <div class="row"><span class="stars">★★★★☆<small>4,3 · 31 avis</small></span><span class="price">12,99 €</span></div>
+                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/100-pourquoi.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0H4JCLJT9" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
+            </article>
+            <article class="book" data-type="albums">
+                <a class="cover" href="livre/pour-toujours-dans-mon-coeur-petite-girafe.html"><picture><source type="image/webp" srcset="images/image-9-240.webp 240w, images/image-9-480.webp 480w, images/image-9.webp 800w" sizes="(max-width:700px) 45vw, 260px"><img src="images/image-9.jpg" alt="Couverture du livre Pour toujours dans mon cœur, Petite girafe" width="600" height="900" loading="lazy"></picture></a>
+                <span class="tag">Album illustré</span>
+                <h3><a href="livre/pour-toujours-dans-mon-coeur-petite-girafe.html" style="text-decoration:none;color:inherit">Pour toujours dans mon cœur, Petite girafe</a></h3>
+                <p>Tissaïa la petite girafe découvre la savane. Un album tendre à lire avant la nuit.</p>
+                <div class="row"><span class="stars">★★★★☆<small>4,3 · 152 avis</small></span><span class="price">11,95 €</span></div>
+                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/pour-toujours-dans-mon-coeur-petite-girafe.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0D36H833M" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
+            </article>
+            <article class="book" data-type="albums">
+                <a class="cover" href="livre/une-histoire-et-au-lit.html"><picture><source type="image/webp" srcset="images/image-10-240.webp 240w, images/image-10-480.webp 480w, images/image-10.webp 800w" sizes="(max-width:700px) 45vw, 260px"><img src="images/image-10.jpg" alt="Couverture du livre Une histoire… et au lit !" width="600" height="900" loading="lazy"></picture></a>
+                <span class="tag">Histoires du soir</span>
+                <h3><a href="livre/une-histoire-et-au-lit.html" style="text-decoration:none;color:inherit">Une histoire… et au lit !</a></h3>
+                <p>Sept histoires courtes, drôles et tendres, une pour chaque soir de la semaine.</p>
+                <div class="row"><span class="stars">★★★★☆<small>4,5 · 78 avis</small></span><span class="price">11,95 €</span></div>
+                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/une-histoire-et-au-lit.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0F5PWMFSJ" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
+            </article>
+            <article class="book" data-type="albums">
+                <a class="cover" href="livre/frisson-le-petit-manchot.html"><picture><source type="image/webp" srcset="images/image-11-240.webp 240w, images/image-11-480.webp 480w, images/image-11.webp 800w" sizes="(max-width:700px) 45vw, 260px"><img src="images/image-11.jpg" alt="Couverture du livre Frisson, le petit manchot qui n&#x27;aimait pas le froid" width="600" height="900" loading="lazy"></picture></a>
+                <span class="tag">Album illustré</span>
+                <h3><a href="livre/frisson-le-petit-manchot.html" style="text-decoration:none;color:inherit">Frisson, le petit manchot qui n’aimait pas le froid</a></h3>
+                <p>Un petit manchot frileux, une banquise, et beaucoup de courage. Sur l’amitié, pour les 4-8 ans.</p>
+                <div class="row"><span class="stars">★★★★☆<small>4,2 · 59 avis</small></span><span class="price">12,99 €</span></div>
+                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/frisson-le-petit-manchot.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0G4DKT2SR" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
+            </article>
+            <article class="book" data-type="jeux">
+                <a class="cover" href="livre/mon-livre-anime-des-animaux-rigolos.html"><picture><source type="image/webp" srcset="images/image-15-240.webp 240w, images/image-15-480.webp 480w, images/image-15.webp 800w" sizes="(max-width:700px) 45vw, 260px"><img src="images/image-15.jpg" alt="Couverture du livre Mon Livre Animé des Animaux Rigolos" width="600" height="900" loading="lazy"></picture></a>
+                <span class="tag">Livre animé</span>
+                <h3><a href="livre/mon-livre-anime-des-animaux-rigolos.html" style="text-decoration:none;color:inherit">Mon Livre Animé des Animaux Rigolos</a></h3>
+                <p>Les animaux les plus étonnants de la planète, à faire bouger page après page.</p>
+                <div class="row"><span class="stars">★★★★★<small>4,8 · 25 avis</small></span><span class="price">14,99 €</span></div>
+                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/mon-livre-anime-des-animaux-rigolos.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0FTTVMC4F" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
+            </article>
+        </div>
+
+        <div class="age-head" id="des-7-ans"><h3>Dès 6 ans</h3><span>Romans illustrés, documentaires, BD et jeux, pour lire seul</span><span class="age-links"><a class="link" href="livres-6-8-ans.html">Les 6-8 ans</a> · <a class="link" href="livres-9-12-ans.html">Les 9-12 ans</a> · <a class="link" href="serie/gaspard-10-ans.html">La série Gaspard</a></span></div>
+        <div class="cat-grid">
+            <article class="book" data-type="jeux">
+                <a class="cover" href="livre/piege-dans-le-titanic.html"><picture><source type="image/webp" srcset="images/cover-titanic-240.webp 240w, images/cover-titanic-480.webp 480w, images/cover-titanic.webp 600w" sizes="(max-width:700px) 45vw, 260px"><img src="images/cover-titanic.jpg" alt="Couverture du livre Piégé dans le Titanic" width="600" height="900" loading="lazy"></picture></a>
+                <span class="tag">Dès 9 ans · Livre-jeu · Nouveau</span>
+                <h3><a href="livre/piege-dans-le-titanic.html" style="text-decoration:none;color:inherit">Piégé dans le Titanic</a></h3>
+                <p>À bord du Titanic, l’enfant devient Louis, 10 ans, et choisit son chemin pour échapper au naufrage. Dix fins, dix secrets cachés. Pour les 9-11 ans.</p>
+                <div class="row"><span class="stars">★★★★★<small>5,0 · 12 avis</small></span><span class="price">12,99 €</span></div>
+                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/piege-dans-le-titanic.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0HNKVC1NG" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
+            </article>
+            <article class="book" data-type="jeux">
+                <a class="cover" href="livre/c-est-qui-le-plus-fort.html"><picture><source type="image/webp" srcset="images/cover-cqpf-240.webp 240w, images/cover-cqpf-480.webp 480w, images/cover-cqpf.webp 600w" sizes="(max-width:700px) 45vw, 260px"><img src="images/cover-cqpf.jpg" alt="Couverture du livre C’est qui le plus fort ? 30 duels d’animaux" width="600" height="900" loading="lazy"></picture></a>
+                <span class="tag">Dès 7 ans · Livre-jeu · Nouveau</span>
+                <h3><a href="livre/c-est-qui-le-plus-fort.html" style="text-decoration:none;color:inherit">C’est qui le plus fort ? 30 duels d’animaux</a></h3>
+                <p>Trente duels d’animaux : l’enfant parie, tourne la page et découvre la vraie réponse, le plus souvent observée dans la nature. Pour les 7-11 ans.</p>
+                <div class="row"><span class="stars">★★★★★<small>4,9 · 15 avis</small></span><span class="price">14,77 €</span></div>
+                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/c-est-qui-le-plus-fort.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0HM784C2B" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
+            </article>
+            <article class="book" data-type="jeux">
+                <a class="cover" href="livre/tu-paries-99-defis.html"><picture><source type="image/webp" srcset="images/cover-tu-paries-240.webp 240w, images/cover-tu-paries-480.webp 480w, images/cover-tu-paries.webp 600w" sizes="(max-width:700px) 45vw, 260px"><img src="images/cover-tu-paries.jpg" alt="Couverture du livre TU PARIES ? 99 défis pour battre les grands" width="600" height="900" loading="lazy"></picture></a>
+                <span class="tag">Dès 8 ans · Livre de défis · Nouveau</span>
+                <h3><a href="livre/tu-paries-99-defis.html" style="text-decoration:none;color:inherit">TU PARIES ? 99 défis pour battre les grands</a></h3>
+                <p>99 défis pour battre les grands, et un gage pour chaque perdant : papa imite une poule, tonton parle en robot. Zéro écran. Pour les 8-12 ans.</p>
+                <div class="row"><span class="muted" style="font-size:.85rem">Vient de paraître</span><span class="price">12,99 €</span></div>
+                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/tu-paries-99-defis.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0HSS9RS66" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
+            </article>
+            <article class="book" data-type="jeux">
+                <a class="cover" href="livre/battles-d-aura.html"><picture><source type="image/webp" srcset="images/cover-battles-d-aura-240.webp 240w, images/cover-battles-d-aura-480.webp 480w, images/cover-battles-d-aura.webp 600w" sizes="(max-width:700px) 45vw, 260px"><img src="images/cover-battles-d-aura.jpg" alt="Couverture du livre Battles d’aura" width="600" height="900" loading="lazy"></picture></a>
+                <span class="tag">Dès 9 ans · Livre-jeu · Nouveau</span>
+                <h3><a href="livre/battles-d-aura.html" style="text-decoration:none;color:inherit">Battles d’aura</a></h3>
+                <p>Le livre-jeu du six-seven : une BD avec Maya et Léo, 25 gestes expliqués pas à pas, 16 jeux et un grand tournoi. Debout, sans écran. Pour les 9-12 ans.</p>
+                <div class="row"><span class="muted" style="font-size:.85rem">Vient de paraître</span><span class="price">12,99 €</span></div>
+                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/battles-d-aura.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0HQWH3TFP" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
+            </article>
+            <article class="book" data-type="docs">
+                <a class="cover" href="livre/metiers-secrets-petites-betes.html"><picture><source type="image/webp" srcset="images/cover-metiers-secrets-240.webp 240w, images/cover-metiers-secrets-480.webp 480w, images/cover-metiers-secrets.webp 600w" sizes="(max-width:700px) 45vw, 260px"><img src="images/cover-metiers-secrets.jpg" alt="Couverture du livre Les métiers secrets des petites bêtes du jardin" width="600" height="900" loading="lazy"></picture></a>
+                <span class="tag">Dès 6 ans · Documentaire · Nouveau</span>
+                <h3><a href="livre/metiers-secrets-petites-betes.html" style="text-decoration:none;color:inherit">Les métiers secrets des petites bêtes du jardin</a></h3>
+                <p>Trente petites bêtes du jardin présentées par leur métier : la taupe conductrice de métro, la coccinelle commandante anti-pucerons, le crapaud vigile de nuit. Pour les 6-9 ans.</p>
+                <div class="row"><span class="stars">★★★★★<small>4,6 · 20 avis</small></span><span class="price">12,99 €</span></div>
+                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/metiers-secrets-petites-betes.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0HKMDS52L" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
+            </article>
+            <article class="book" data-type="romans">
+                <a class="cover" href="livre/gaspard-voyageur-du-temps.html"><picture><source type="image/webp" srcset="images/image-3-240.webp 240w, images/image-3-480.webp 480w, images/image-3.webp 800w" sizes="(max-width:700px) 45vw, 260px"><img src="images/image-3.jpg" alt="Couverture du livre Voyageur du temps" width="600" height="900" loading="lazy"></picture></a>
+                <span class="tag"><b class="best">Notre best-seller</b> · Gaspard, 10 ans · Tome 1</span>
+                <h3><a href="livre/gaspard-voyageur-du-temps.html" style="text-decoration:none;color:inherit">Voyageur du temps</a></h3>
+                <p>Grâce à une montre magique, Gaspard traverse les âges : préhistoire, Égypte antique, Japon féodal. Pour les 6-11 ans.</p>
+                <div class="row"><span class="stars">★★★★☆<small>4,5 · 309 avis</small></span><span class="price">14,99 €</span></div>
+                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/gaspard-voyageur-du-temps.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0F9SXN6LG" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
+            </article>
+            <article class="book" data-type="romans">
+                <a class="cover" href="livre/gaspard-la-legende-du-bison-blanc.html"><picture><source type="image/webp" srcset="images/image-4-240.webp 240w, images/image-4-480.webp 480w, images/image-4.webp 800w" sizes="(max-width:700px) 45vw, 260px"><img src="images/image-4.jpg" alt="Couverture du livre La Légende du Bison Blanc" width="600" height="900" loading="lazy"></picture></a>
+                <span class="tag">Gaspard, 10 ans · Tome 2</span>
+                <h3><a href="livre/gaspard-la-legende-du-bison-blanc.html" style="text-decoration:none;color:inherit">La Légende du Bison Blanc</a></h3>
+                <p>Vivre comme un jeune Sioux et partir sur la trace du Bison Blanc pour sauver la tribu.</p>
+                <div class="row"><span class="stars">★★★★☆<small>4,5 · 196 avis</small></span><span class="price">14,99 €</span></div>
+                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/gaspard-la-legende-du-bison-blanc.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0F9P8DGYV" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
+            </article>
+            <article class="book" data-type="romans">
+                <a class="cover" href="livre/gaspard-au-dela-de-l-ocean.html"><picture><source type="image/webp" srcset="images/image-5-240.webp 240w, images/image-5-480.webp 480w, images/image-5.webp 800w" sizes="(max-width:700px) 45vw, 260px"><img src="images/image-5.jpg" alt="Couverture du livre Au-delà de l&#x27;océan" width="600" height="900" loading="lazy"></picture></a>
+                <span class="tag">Gaspard, 10 ans · Tome 3</span>
+                <h3><a href="livre/gaspard-au-dela-de-l-ocean.html" style="text-decoration:none;color:inherit">Au-delà de l’océan</a></h3>
+                <p>Cap sur les îles Marquises, bien avant les premiers explorateurs, avec Tahia, la fille du chef.</p>
+                <div class="row"><span class="stars">★★★★☆<small>4,4 · 119 avis</small></span><span class="price">14,99 €</span></div>
+                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/gaspard-au-dela-de-l-ocean.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0F9DX17MV" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
+            </article>
+            <article class="book" data-type="romans">
+                <a class="cover" href="livre/gaspard-les-graines-de-la-liberte.html"><picture><source type="image/webp" srcset="images/image-6-240.webp 240w, images/image-6-480.webp 480w, images/image-6.webp 800w" sizes="(max-width:700px) 45vw, 260px"><img src="images/image-6.jpg" alt="Couverture du livre Les Graines de la Liberté" width="600" height="900" loading="lazy"></picture></a>
+                <span class="tag">Gaspard, 10 ans · Tome 4</span>
+                <h3><a href="livre/gaspard-les-graines-de-la-liberte.html" style="text-decoration:none;color:inherit">Les Graines de la Liberté</a></h3>
+                <p>Dans une plantation du Brésil colonial, Gaspard se lie avec Joachim, fils d’esclave. Une aventure sur la liberté.</p>
+                <div class="row"><span class="stars">★★★★☆<small>3,9 · 78 avis</small></span><span class="price">14,99 €</span></div>
+                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/gaspard-les-graines-de-la-liberte.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0F8VGYNL3" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
+            </article>
+            <article class="book" data-type="romans">
+                <a class="cover" href="livre/gaspard-le-secret-de-la-montre-magique.html"><picture><source type="image/webp" srcset="images/image-7-240.webp 240w, images/image-7-480.webp 480w, images/image-7.webp 800w" sizes="(max-width:700px) 45vw, 260px"><img src="images/image-7.jpg" alt="Couverture du livre Le Secret de la Montre Magique" width="600" height="900" loading="lazy"></picture></a>
+                <span class="tag">Gaspard, 10 ans · Tome 5</span>
+                <h3><a href="livre/gaspard-le-secret-de-la-montre-magique.html" style="text-decoration:none;color:inherit">Le Secret de la Montre Magique</a></h3>
+                <p>Gaspard remonte les siècles et rencontre ses ancêtres. Le mystère de la montre, enfin.</p>
+                <div class="row"><span class="stars">★★★★★<small>4,8 · 39 avis</small></span><span class="price">14,99 €</span></div>
+                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/gaspard-le-secret-de-la-montre-magique.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0FT7ZVY8M" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
+            </article>
+            <article class="book" data-type="romans">
+                <a class="cover" href="livre/gaspard-le-grand-voyage-integrale.html"><picture><source type="image/webp" srcset="images/cover-gaspard-integrale-240.webp 240w, images/cover-gaspard-integrale-480.webp 480w, images/cover-gaspard-integrale.webp 600w" sizes="(max-width:700px) 45vw, 260px"><img src="images/cover-gaspard-integrale.jpg" alt="Couverture du livre Gaspard, 10 ans : Le Grand Voyage" width="600" height="900" loading="lazy"></picture></a>
+                <span class="tag">Gaspard, 10 ans · Intégrale reliée · Nouveau</span>
+                <h3><a href="livre/gaspard-le-grand-voyage-integrale.html" style="text-decoration:none;color:inherit">Gaspard, 10 ans : Le Grand Voyage</a></h3>
+                <p>Les cinq aventures de Gaspard dans un seul livre relié, tout en couleur : 396 pages, 15 € de moins que les cinq tomes achetés séparément. Pour les 8-12 ans.</p>
+                <div class="row"><span class="muted" style="font-size:.85rem">Vient de paraître</span><span class="price">60,00 €</span></div>
+                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/gaspard-le-grand-voyage-integrale.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0HPK4ZGS7" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
+            </article>
+            <article class="book" data-type="docs">
+                <a class="cover" href="livre/guide-de-survie-des-enfants-debrouillards.html"><picture><source type="image/webp" srcset="images/cover-guide-survie-240.webp 240w, images/cover-guide-survie-480.webp 480w, images/cover-guide-survie.webp 600w" sizes="(max-width:700px) 45vw, 260px"><img src="images/cover-guide-survie.jpg" alt="Couverture du livre Le Guide de survie des enfants débrouillards" width="600" height="900" loading="lazy"></picture></a>
+                <span class="tag">Documentaire</span>
+                <h3><a href="livre/guide-de-survie-des-enfants-debrouillards.html" style="text-decoration:none;color:inherit">Le Guide de survie des enfants débrouillards</a></h3>
+                <p>Soixante astuces vraies pour se débrouiller dans la nature, avec Mila, Tom et Boussole le chien.</p>
+                <div class="row"><span class="stars">★★★★☆<small>4,5 · 13 avis</small></span><span class="price">12,99 €</span></div>
+                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/guide-de-survie-des-enfants-debrouillards.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0H6V9W53D" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
+            </article>
+            <article class="book" data-type="docs">
+                <a class="cover" href="livre/50-erreurs-geniales.html"><picture><source type="image/webp" srcset="images/image-14-240.webp 240w, images/image-14-480.webp 480w, images/image-14.webp 800w" sizes="(max-width:700px) 45vw, 260px"><img src="images/image-14.jpg" alt="Couverture du livre 50 Erreurs Géniales qui ont changé le monde" width="600" height="900" loading="lazy"></picture></a>
+                <span class="tag">Documentaire</span>
+                <h3><a href="livre/50-erreurs-geniales.html" style="text-decoration:none;color:inherit">50 Erreurs Géniales qui ont changé le monde</a></h3>
+                <p>Le roquefort, le stéthoscope, la pénicilline : cinquante découvertes nées d’une erreur. Pour les 7-12 ans.</p>
+                <div class="row"><span class="stars">★★★★☆<small>4,2 · 78 avis</small></span><span class="price">12,99 €</span></div>
+                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/50-erreurs-geniales.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0FTS6HJJ9" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
+            </article>
+            <article class="book" data-type="docs">
+                <a class="cover" href="livre/50-erreurs-monumentales.html"><picture><source type="image/webp" srcset="images/cover-50-erreurs-histoire-240.webp 240w, images/cover-50-erreurs-histoire-480.webp 480w, images/cover-50-erreurs-histoire.webp 600w" sizes="(max-width:700px) 45vw, 260px"><img src="images/cover-50-erreurs-histoire.jpg" alt="Couverture du livre 50 Erreurs monumentales qui ont changé l’Histoire" width="600" height="900" loading="lazy"></picture></a>
+                <span class="tag">Documentaire</span>
+                <h3><a href="livre/50-erreurs-monumentales.html" style="text-decoration:none;color:inherit">50 Erreurs monumentales qui ont changé l’Histoire</a></h3>
+                <p>Colomb qui se trompe de continent, la tour de Pise qui penche : cinquante boulettes vraies de l’Histoire. Pour les 7-12 ans.</p>
+                <div class="row"><span class="stars" style="color:var(--ink-3)"><small>Nouveauté</small></span><span class="price">12,99 €</span></div>
+                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/50-erreurs-monumentales.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0HS8MT9X2" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
+            </article>
+            <article class="book" data-type="docs">
+                <a class="cover" href="livre/50-erreurs-animaux.html"><picture><source type="image/webp" srcset="images/cover-50-erreurs-animaux-240.webp 240w, images/cover-50-erreurs-animaux-480.webp 480w, images/cover-50-erreurs-animaux.webp 600w" sizes="(max-width:700px) 45vw, 260px"><img src="images/cover-50-erreurs-animaux.jpg" alt="Couverture du livre 50 Erreurs que tout le monde croit sur les animaux" width="600" height="900" loading="lazy"></picture></a>
+                <span class="tag">Documentaire</span>
+                <h3><a href="livre/50-erreurs-animaux.html" style="text-decoration:none;color:inherit">50 Erreurs que tout le monde croit sur les animaux</a></h3>
+                <p>Le poisson rouge qui oublie tout, le taureau qui déteste le rouge : cinquante idées reçues démontées. Pour les 7-12 ans.</p>
+                <div class="row"><span class="stars" style="color:var(--ink-3)"><small>Nouveauté</small></span><span class="price">12,99 €</span></div>
+                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/50-erreurs-animaux.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0HS7ZPN7Q" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
+            </article>
+            <article class="book" data-type="docs">
+                <a class="cover" href="livre/incroyapedia.html"><picture><source type="image/webp" srcset="images/cover-incroyapedia-240.webp 240w, images/cover-incroyapedia-480.webp 480w, images/cover-incroyapedia.webp 600w" sizes="(max-width:700px) 45vw, 260px"><img src="images/cover-incroyapedia.jpg" alt="Couverture du livre Incroyapédia : 60 Super-Pouvoirs Réels" width="600" height="900" loading="lazy"></picture></a>
+                <span class="tag">Encyclopédie</span>
+                <h3><a href="livre/incroyapedia.html" style="text-decoration:none;color:inherit">Incroyapédia : 60 Super-Pouvoirs Réels</a></h3>
+                <p>Soixante animaux, soixante super-pouvoirs, et tout est vrai. Pour les 7-11 ans.</p>
+                <div class="row"><span class="stars">★★★★☆<small>4,5 · 17 avis</small></span><span class="price">12,99 €</span></div>
+                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/incroyapedia.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0H3NKTD14" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
+            </article>
+            <article class="book" data-type="romans">
+                <a class="cover" href="livre/leo-et-la-loi-de-murphy.html"><picture><source type="image/webp" srcset="images/cover-leo-murphy-240.webp 240w, images/cover-leo-murphy-480.webp 480w, images/cover-leo-murphy.webp 600w" sizes="(max-width:700px) 45vw, 260px"><img src="images/cover-leo-murphy.jpg" alt="Couverture du livre Léo et la loi de Murphy" width="600" height="900" loading="lazy"></picture></a>
+                <span class="tag">BD humour · dès 8 ans</span>
+                <h3><a href="livre/leo-et-la-loi-de-murphy.html" style="text-decoration:none;color:inherit">Léo et la loi de Murphy</a></h3>
+                <p>Soixante catastrophes hilarantes en BD couleur. Un livre drôle qui apprend à relativiser.</p>
+                <div class="row"><span class="stars">★★★★☆<small>4,3 · 22 avis</small></span><span class="price">12,99 €</span></div>
+                <div class="row" style="margin-top:8px"><a class="link arrow" href="livre/leo-et-la-loi-de-murphy.html">Découvrir</a><a class="muted" style="font-size:.85rem;text-decoration:none" href="https://www.amazon.fr/dp/B0GYKRPQLL" target="_blank" rel="noopener noreferrer">Amazon.fr</a></div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- ===== ARÈNE ===== -->
+<section class="arene-band">
+    <div class="wrap">
+        <div class="arene-box">
+            <img src="images/arene-hippo-croco-riviere.jpg" alt="L’Arène des Duels : un hippopotame et un crocodile s’affrontent au bord d’une rivière" width="600" height="400" loading="lazy">
+            <div>
+                <span class="eyebrow">Gratuit · Sans inscription · Sans publicité</span>
+                <h2>L’Arène des Duels, le jeu vidéo du livre</h2>
+                <p>Le prolongement de <a href="livre/c-est-qui-le-plus-fort.html"><em>C’est qui le plus fort ?</em></a> : l’enfant choisit son animal, devine qui gagne et défie ses copains, sur téléphone, tablette ou ordinateur.</p>
+                <a class="btn" href="arene/">Jouer à l’Arène</a>
             </div>
         </div>
     </div>
@@ -714,8 +749,8 @@
         <div>
             <span class="eyebrow">Les auteurs</span>
             <h2>Michèle et Vincent Chevalier</h2>
-            <p>Tout a commencé un dimanche d’hiver. Vincent racontait à ses neveux une histoire inventée à la volée — un garçon de dix ans propulsé au temps des dinosaures. Michèle, sa mère, l’écoutait : « Cette histoire, il faudrait l’écrire. » Ce soir-là, la famille Chevalier commençait sa première aventure éditoriale.</p>
-            <p><strong>Vincent</strong> écrit. Ses voyages — Polynésie, Brésil, Japon — sont devenus les décors de la série <em>Gaspard, 10 ans</em>, avant les albums tendres, les encyclopédies <em>100 Pourquoi</em> et les livres pour apprendre en riant.</p>
+            <p>Tout a commencé un dimanche d’hiver. Vincent racontait à ses neveux une histoire inventée à la volée : un garçon de dix ans propulsé au temps des dinosaures. Michèle, sa mère, l’écoutait : « Cette histoire, il faudrait l’écrire. » Ce soir-là, la famille Chevalier commençait sa première aventure éditoriale.</p>
+            <p><strong>Vincent</strong> écrit. Ses voyages (Polynésie, Brésil, Japon) sont devenus les décors de la série <em>Gaspard, 10 ans</em>, avant les albums tendres, les encyclopédies <em>100 Pourquoi</em> et les livres pour apprendre en riant.</p>
             <p><strong>Michèle</strong> est coautrice et première lectrice, attentive à chaque mot et à chaque image. C’est elle qui dit « cette fin est trop triste » ou « là, c’est parfait, on n’y touche plus ».</p>
             <p>Deux plumes, deux générations, une seule ambition : que l’enfant demande la suite.</p>
             <p class="note">Nos illustrations sont créées avec l’aide de l’intelligence artificielle, puis dirigées, retouchées et validées page par page par nos soins. Nous préférons le dire clairement.</p>
@@ -753,12 +788,16 @@
         </div>
         <div class="faq-list">
             <details>
+                <summary>Quel livre choisir pour mon enfant ?</summary>
+                <p>Partez de son âge et de ce qu’il aime. Notre <a href="quel-livre-choisir.html">petit questionnaire</a> propose en trois questions les livres qui lui ressemblent ; nos pages <a href="livres-3-5-ans.html">3-5 ans</a>, <a href="livres-6-8-ans.html">6-8 ans</a> et <a href="livres-9-12-ans.html">9-12 ans</a> donnent nos conseils âge par âge.</p>
+            </details>
+            <details>
                 <summary>Mon enfant n’aime pas lire. Par quoi commencer ?</summary>
                 <p>Par un livre court à sa mesure. Nos romans sont découpés en chapitres brefs, avec une illustration presque à chaque page, pour que l’enfant ait très vite le sentiment d’avancer. Pour un lecteur hésitant de 7 à 10 ans, <a href="livre/gaspard-voyageur-du-temps.html"><em>Gaspard, Voyageur du temps</em></a> est le bon point de départ ; pour les plus petits, <a href="livre/100-pourquoi.html"><em>100 Pourquoi</em></a> se lit en piochant une question au hasard.</p>
             </details>
             <details>
                 <summary>Les livres sont-ils tous illustrés en couleurs ?</summary>
-                <p>Oui. Tous nos livres sont imprimés en couleurs, au format broché, avec au minimum une illustration par double page — et le plus souvent une par page.</p>
+                <p>Oui. Tous nos livres sont imprimés en couleurs, au format broché, avec au minimum une illustration par double page, et le plus souvent une par page.</p>
             </details>
             <details>
                 <summary>Faut-il lire la série Gaspard dans l’ordre ?</summary>
@@ -766,7 +805,7 @@
             </details>
             <details>
                 <summary>Qu’est-ce que l’enfant apprend en lisant ?</summary>
-                <p>Beaucoup, sans s’en rendre compte. Chaque roman de Gaspard se passe à une époque réelle — Sioux, Marquises, Brésil colonial — et les encyclopédies répondent à de vraies questions avec des réponses exactes, vérifiées et formulées pour son âge. L’apprentissage vient avec le plaisir, jamais à sa place.</p>
+                <p>Beaucoup, sans s’en rendre compte. Chaque roman de Gaspard se passe à une époque réelle (Sioux, Marquises, Brésil colonial), et les encyclopédies répondent à de vraies questions avec des réponses exactes, vérifiées et formulées pour son âge. L’apprentissage vient avec le plaisir, jamais à sa place.</p>
             </details>
             <details>
                 <summary>Comment fonctionne le livre offert ?</summary>
@@ -788,7 +827,7 @@
                 <h2>Travaillons ensemble</h2>
                 <p>Commandes groupées, exemplaires de lecture pour les classes, rencontres avec les auteurs, service de presse : écrivez-nous, nous répondons sous 48 heures.</p>
             </div>
-            <div style="display:flex;flex-direction:column;gap:12px;align-items:flex-start"><a class="btn" href="presse.html">Dossier de presse et kit visuels</a><a class="link arrow" href="mailto:contact@editions-chevalier.fr?subject=Contact%20professionnel">contact@editions-chevalier.fr</a></div>
+            <div style="display:flex;flex-direction:column;gap:12px;align-items:flex-start"><a class="btn" href="enseignants.html">Espace enseignants</a><a class="link arrow" href="presse.html">Dossier de presse et kit visuels</a><a class="link arrow" href="mailto:contact@editions-chevalier.fr?subject=Contact%20professionnel">contact@editions-chevalier.fr</a></div>
         </div>
     </div>
 </section>
@@ -834,7 +873,7 @@
             </div>
         </div>
         <div class="copy">
-            <span>© 2026 Famille Chevalier — Michèle et Vincent Chevalier. Tous droits réservés.</span>
+            <span>© 2026 Famille Chevalier, Michèle et Vincent Chevalier. Tous droits réservés.</span>
             <span><a href="mailto:contact@editions-chevalier.fr">Contact</a> · <a href="avis/">Laisser un avis</a> · <a href="#" onclick="document.getElementById('legalModal').classList.add('show');return false;">Mentions légales</a> · <a href="#" onclick="document.getElementById('privacyModal').classList.add('show');return false;">Confidentialité</a></span>
         </div>
     </div>
@@ -852,7 +891,7 @@
         <p><b>Partage :</b> vos données ne sont ni vendues ni transmises à des tiers. Seuls nos prestataires techniques les traitent, pour notre compte : Google (formulaire et fichier des inscrits) et Brevo, société française qui envoie nos emails.</p>
         <p><b>Mesure d’audience :</b> les liens de nos emails (livre offert, message de vérification, annonces) sont propres à chaque destinataire. Ils nous indiquent si vous avez ouvert le livre, visité une page ou cliqué vers Amazon. Brevo ajoute à chaque email une image invisible et fait passer les liens par ses serveurs : il compte ainsi les ouvertures et les clics de façon globale, sans les relier à votre adresse. Quand vous arrivez par l’un de nos liens, votre identifiant est gardé dans votre navigateur le temps de la visite. Sur le site, nous comptons aussi les pages vues (la page et la provenance : type de site, ou nom du site d’origine s’il n’entre dans aucun type, jamais l’adresse exacte de la page) et les clics vers Amazon, sans cookie, et sans vous identifier si vous ne venez pas d’un de nos emails. Ces informations servent uniquement à mesurer l’intérêt pour nos livres et à écarter les abus ; elles ne sont jamais transmises à des tiers. Pour vous opposer à ce suivi, écrivez-nous.</p>
         <p id="confidentialite-jeu"><b>Jeu « L’Arène des Duels » :</b> le jeu ne demande rien à l’enfant (ni compte, ni prénom) et garde sa progression sur l’appareil. Pour savoir s’il plaît, il compte les ouvertures, les parties et les animaux gagnés, par type d’appareil (téléphone, tablette, ordinateur), sans cookie ni identifiant : rien ne permet de reconnaître un enfant ou un appareil. Ces compteurs, envoyés à notre script Google, sont additionnés chaque jour et servent uniquement à mesurer l’intérêt pour le jeu. L’espace parents du jeu permet de couper ce comptage (« Compter cet appareil : NON »). Le mode « chacun son téléphone » passe par un service de mise en relation (PeerJS) le temps d’une partie ; rien n’est conservé.</p>
-        <p><b>Vos droits :</b> accès, rectification, suppression, opposition — en écrivant à contact@editions-chevalier.fr. Demande traitée sous 48 heures.</p>
+        <p><b>Vos droits :</b> accès, rectification, suppression, opposition, en écrivant à contact@editions-chevalier.fr. Demande traitée sous 48 heures.</p>
         <button class="btn" type="button" onclick="document.getElementById('privacyModal').classList.remove('show')">Fermer</button>
     </div>
 </div>
@@ -863,7 +902,7 @@
         <p><b>Éditeur du site :</b> Famille Chevalier, activité d’édition indépendante.</p>
         <p><b>Directrice éditoriale :</b> Michèle Chevalier.</p>
         <p><b>Contact :</b> contact@editions-chevalier.fr</p>
-        <p><b>Hébergeur :</b> GitHub, Inc. — 88 Colin P Kelly Jr St, San Francisco, CA 94107, États-Unis.</p>
+        <p><b>Hébergeur :</b> GitHub, Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, États-Unis.</p>
         <p><b>Propriété intellectuelle :</b> l’ensemble du contenu de ce site (textes, illustrations, couvertures) est protégé par le droit d’auteur. Toute reproduction est interdite sans autorisation écrite.</p>
         <p><b>Cookies et mesure d’audience :</b> ce site ne dépose aucun cookie publicitaire ni de réseau social. Il compte les pages vues sans cookie, pour son seul usage ; le détail (outils, données, droit d’opposition) figure dans la politique de confidentialité.</p>
         <p><b>Droit applicable :</b> droit français.</p>
@@ -1011,7 +1050,7 @@
             + '<div class="gift-btns"><a class="btn" id="freeBookPdfLink" href="' + pdfUrl + '" target="_blank" rel="noopener">Lire le livre en ligne</a>'
             + '<a class="btn btn-ghost" id="freeBookDlLink" href="' + pdfUrl + '" download>Télécharger le PDF</a></div>'
             + '<p>Le livre s\'ouvre dans un nouvel onglet ; c\'est un vrai livre illustré, il peut prendre quelques secondes à s\'afficher. Vous pouvez aussi le télécharger pour le garder sur votre ordinateur, votre tablette ou votre téléphone.</p>'
-            + '<p>Le lien vous est aussi envoyé par email, pour le rouvrir quand vous voulez — pensez à vérifier les courriers indésirables.</p>'
+            + '<p>Le lien vous est aussi envoyé par email, pour le rouvrir quand vous voulez ; pensez à vérifier les courriers indésirables.</p>'
             + '<p>Si vous avez un moment, dites en quelques mots ce que votre enfant en a pensé : <a class="link" href="' + reviewUrl + '" target="_blank" rel="noopener">écrire un avis sur Amazon</a>. C\'est à peu près tout ce qui nous fait connaître.</p>';
         form.style.display = 'none'; succ.style.display = 'block';
         window.open(pdfUrl, '_blank');
@@ -1023,6 +1062,34 @@
         var input = this.querySelector('input'); var email = input.value.trim(); if(!email) return;
         try { fetch(APPS_SCRIPT_URL + '?action=email&email=' + encodeURIComponent(email) + '&book=Newsletter&source=footer', {mode:'no-cors'}); } catch(e){}
         this.innerHTML = '<p style="font-size:.9rem">Merci, vous êtes inscrit(e).</p>';
+    });
+})();
+</script>
+<script>
+(function(){
+    /* Sélecteur « Mon enfant a… » : affiche trois livres, sans quitter la page */
+    var chips = document.querySelectorAll('.ap-chips a[data-age]');
+    chips.forEach(function(a){
+        a.addEventListener('click', function(ev){
+            ev.preventDefault();
+            var id = a.getAttribute('data-age'), open = a.getAttribute('aria-expanded') !== 'true';
+            chips.forEach(function(c){ c.setAttribute('aria-expanded', 'false'); c.classList.remove('is-on'); });
+            document.querySelectorAll('.ap-group').forEach(function(g){ g.hidden = true; });
+            if (open) { a.setAttribute('aria-expanded', 'true'); a.classList.add('is-on'); document.getElementById(id).hidden = false; }
+        });
+    });
+    /* Filtres du catalogue : un type à la fois ; une tranche d'âge vide disparaît */
+    var btns = document.querySelectorAll('.filters .chip');
+    btns.forEach(function(b){
+        b.addEventListener('click', function(){
+            var f = b.getAttribute('data-filter');
+            btns.forEach(function(x){ var on = x === b; x.classList.toggle('is-on', on); x.setAttribute('aria-pressed', on); });
+            document.querySelectorAll('#catalogue .book').forEach(function(card){ card.hidden = !(f === 'tous' || card.getAttribute('data-type') === f); });
+            document.querySelectorAll('#catalogue .cat-grid').forEach(function(grid){
+                var any = grid.querySelector('.book:not([hidden])'), head = grid.previousElementSibling;
+                grid.hidden = !any; if (head && head.classList.contains('age-head')) head.hidden = !any;
+            });
+        });
     });
 })();
 </script>

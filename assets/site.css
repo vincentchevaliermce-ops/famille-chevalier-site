@@ -370,3 +370,38 @@ footer h2.foot-h{font-family:var(--sans);font-size:.75rem;line-height:1.6;letter
     .bon-for{font-size:30pt}.bon-title{font-size:16pt}.bon-mot{font-size:14pt}.bon-de{font-size:12pt}.bon-foot{font-size:10pt}.bon-eyebrow{font-size:10pt}
     .noel-band,.site-header{display:none}
 }
+/* Accueil : sélecteur « Mon enfant a… » */
+.age-picker{margin:26px 0 0;max-width:560px}
+.ap-chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.ap-chips span{font-size:.92rem;color:var(--ink-2);margin-right:4px;font-weight:500}
+.ap-chips a{font-size:.9rem;font-weight:500;text-decoration:none;color:var(--ink);border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 16px;transition:border-color .2s,background .2s}
+.ap-chips a:hover{border-color:var(--ink)}
+.ap-chips a.is-on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.ap-chips a.ap-quiz{border-style:dashed;color:var(--accent-ink)}
+.ap-group{margin-top:18px;background:var(--cream);border:1px solid var(--line);border-radius:10px;padding:18px 18px 14px}
+.ap-group .minis{max-width:420px}
+.ap-group p{margin-top:12px;font-size:.92rem}
+.head-links{display:flex;gap:22px;flex-wrap:wrap}
+/* Accueil : filtres du catalogue */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:-8px 0 6px}
+.chip{font:inherit;font-size:.9rem;font-weight:500;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;cursor:pointer;transition:border-color .2s,background .2s}
+.chip:hover{border-color:var(--ink)}
+.chip.is-on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.book a.cover.has-badge{position:relative}
+.book a.cover.has-badge::after{content:attr(data-badge);position:absolute;top:10px;left:10px;background:var(--accent);color:#fff;font-size:.7rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:5px 9px;border-radius:4px;box-shadow:0 4px 10px rgba(28,31,42,.2)}
+/* Accueil : Arène des Duels */
+.arene-band{padding-top:0}
+.arene-box{display:grid;grid-template-columns:1fr 1.1fr;gap:44px;align-items:center;background:var(--ink);color:#fff;border-radius:12px;overflow:hidden}
+.arene-box img{width:100%;height:100%;object-fit:cover;min-height:280px}
+.arene-box > div{padding:36px 40px 36px 0}
+.arene-box h2{margin:10px 0 12px;color:#fff}
+.arene-box p{color:rgba(255,255,255,.82);margin-bottom:22px;max-width:52ch}
+.arene-box p a{color:#fff}
+.arene-box .eyebrow{color:#F0A78F}
+.arene-box .btn{background:#fff;color:var(--ink);border-color:#fff}
+.arene-box .btn:hover{background:var(--cream)}
+@media(max-width:900px){.arene-box{grid-template-columns:1fr;gap:0}.arene-box > div{padding:26px 24px 30px}.arene-box img{min-height:200px;max-height:260px}}
+@media(max-width:700px){.ap-chips a{padding:8px 13px}.ap-chips span{width:100%}}
+.tag b.best{color:var(--accent);font-weight:600}
+.hero-proof{gap:28px}
+@media(min-width:981px){.hero-proof{flex-wrap:nowrap}}
